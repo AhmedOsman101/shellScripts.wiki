@@ -22,4 +22,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mkpython](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mkpython)
+[mkpython](https://github.com/AhmedOsman101/shellScripts/blob/main/mkpython)

@@ -16,4 +16,4 @@ rename-spaces [options] [arguments]
 
 ## Source
 
-[rename-spaces](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/rename-spaces)
+[rename-spaces](https://github.com/AhmedOsman101/shellScripts/blob/main/rename-spaces)

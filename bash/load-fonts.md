@@ -17,4 +17,4 @@ load-fonts [options] [arguments]
 
 ## Source
 
-[load-fonts](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/load-fonts)
+[load-fonts](https://github.com/AhmedOsman101/shellScripts/blob/main/load-fonts)

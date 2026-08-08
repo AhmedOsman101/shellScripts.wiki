@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[copycat](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/copycat)
+[copycat](https://github.com/AhmedOsman101/shellScripts/blob/main/copycat)

@@ -14,4 +14,4 @@ eval "$(include "lib/cmdarg.sh")"
 
 ## Source
 
-[lib/cmdarg.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/lib/cmdarg.sh)
+[lib/cmdarg.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/lib/cmdarg.sh)

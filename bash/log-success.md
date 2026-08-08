@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[log-success](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/log-success)
+[log-success](https://github.com/AhmedOsman101/shellScripts/blob/main/log-success)

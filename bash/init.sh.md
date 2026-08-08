@@ -16,4 +16,4 @@ init.sh [options] [arguments]
 
 ## Source
 
-[init.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/init.sh)
+[init.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/init.sh)

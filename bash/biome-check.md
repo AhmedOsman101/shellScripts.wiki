@@ -35,4 +35,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[biome-check](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/biome-check)
+[biome-check](https://github.com/AhmedOsman101/shellScripts/blob/main/biome-check)

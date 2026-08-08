@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[fix-arabic-fonts](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/fix-arabic-fonts)
+[fix-arabic-fonts](https://github.com/AhmedOsman101/shellScripts/blob/main/fix-arabic-fonts)

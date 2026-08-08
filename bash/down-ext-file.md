@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[down-ext-file](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/down-ext-file)
+[down-ext-file](https://github.com/AhmedOsman101/shellScripts/blob/main/down-ext-file)

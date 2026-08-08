@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[install-ext](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/install-ext)
+[install-ext](https://github.com/AhmedOsman101/shellScripts/blob/main/install-ext)

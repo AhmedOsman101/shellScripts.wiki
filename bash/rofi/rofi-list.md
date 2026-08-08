@@ -17,4 +17,4 @@ rofi-list [options] [arguments]
 
 ## Source
 
-[rofi-list](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/rofi/rofi-list)
+[rofi-list](https://github.com/AhmedOsman101/shellScripts/blob/main/rofi/rofi-list)

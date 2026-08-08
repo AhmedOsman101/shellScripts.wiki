@@ -17,4 +17,4 @@ insert-selection [options] [arguments]
 
 ## Source
 
-[insert-selection](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/insert-selection)
+[insert-selection](https://github.com/AhmedOsman101/shellScripts/blob/main/insert-selection)

@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[updateSpicetify](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/updateSpicetify)
+[updateSpicetify](https://github.com/AhmedOsman101/shellScripts/blob/main/updateSpicetify)

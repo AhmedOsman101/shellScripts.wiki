@@ -32,4 +32,4 @@ sec2time 0.5
 
 ## Source
 
-[sec2time](https://github.com/AhmedOsman101/shellScripts/tree/cpp/sec2time)
+[sec2time](https://github.com/AhmedOsman101/shellScripts/blob/cpp/sec2time.cpp)

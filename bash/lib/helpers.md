@@ -14,4 +14,4 @@ eval "$(include "lib/helpers.sh")"
 
 ## Source
 
-[lib/helpers.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/lib/helpers.sh)
+[lib/helpers.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/lib/helpers.sh)

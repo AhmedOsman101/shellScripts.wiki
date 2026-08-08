@@ -35,4 +35,4 @@ No external dependencies.
 
 ## Source
 
-[trunc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/trunc)
+[trunc](https://github.com/AhmedOsman101/shellScripts/blob/main/trunc)

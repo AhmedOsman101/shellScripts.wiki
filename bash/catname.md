@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[catname](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/catname)
+[catname](https://github.com/AhmedOsman101/shellScripts/blob/main/catname)

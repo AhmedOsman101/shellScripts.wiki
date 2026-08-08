@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[get-package-manager](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-package-manager)
+[get-package-manager](https://github.com/AhmedOsman101/shellScripts/blob/main/get-package-manager)

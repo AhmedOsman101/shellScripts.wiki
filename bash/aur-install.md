@@ -18,4 +18,4 @@ aur-install [options] [arguments]
 
 ## Source
 
-[aur-install](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/aur-install)
+[aur-install](https://github.com/AhmedOsman101/shellScripts/blob/main/aur-install)

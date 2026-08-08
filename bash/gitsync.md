@@ -32,4 +32,4 @@ Optional Arguments:
 
 ## Source
 
-[gitsync](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/gitsync)
+[gitsync](https://github.com/AhmedOsman101/shellScripts/blob/main/gitsync)

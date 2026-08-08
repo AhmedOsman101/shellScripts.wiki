@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[check-deps](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/check-deps)
+[check-deps](https://github.com/AhmedOsman101/shellScripts/blob/main/check-deps)

@@ -14,4 +14,4 @@ eval "$(include "lib/compile.sh")"
 
 ## Source
 
-[lib/compile.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/lib/compile.sh)
+[lib/compile.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/lib/compile.sh)

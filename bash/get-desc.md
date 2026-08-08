@@ -20,4 +20,4 @@ No external dependencies.
 
 ## Source
 
-[get-desc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-desc)
+[get-desc](https://github.com/AhmedOsman101/shellScripts/blob/main/get-desc)

@@ -47,4 +47,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[image-text](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/image-text)
+[image-text](https://github.com/AhmedOsman101/shellScripts/blob/main/image-text)

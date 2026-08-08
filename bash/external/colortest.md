@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[colortest](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/external/colortest)
+[colortest](https://github.com/AhmedOsman101/shellScripts/blob/main/external/colortest)

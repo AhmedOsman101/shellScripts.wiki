@@ -22,4 +22,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[install-ext-online](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/install-ext-online)
+[install-ext-online](https://github.com/AhmedOsman101/shellScripts/blob/main/install-ext-online)

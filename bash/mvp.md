@@ -34,4 +34,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mvp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mvp)
+[mvp](https://github.com/AhmedOsman101/shellScripts/blob/main/mvp)

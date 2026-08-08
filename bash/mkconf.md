@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mkconf](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mkconf)
+[mkconf](https://github.com/AhmedOsman101/shellScripts/blob/main/mkconf)

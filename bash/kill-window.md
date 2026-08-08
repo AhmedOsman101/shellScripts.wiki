@@ -19,4 +19,4 @@ kill-window [options] [arguments]
 
 ## Source
 
-[kill-window](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/kill-window)
+[kill-window](https://github.com/AhmedOsman101/shellScripts/blob/main/kill-window)

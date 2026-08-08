@@ -35,4 +35,4 @@ Optional Arguments:
 
 ## Source
 
-[blank-image](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/blank-image)
+[blank-image](https://github.com/AhmedOsman101/shellScripts/blob/main/blank-image)

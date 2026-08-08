@@ -20,4 +20,4 @@ fzf-preview [options] [arguments]
 
 ## Source
 
-[fzf-preview](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/fzf-preview)
+[fzf-preview](https://github.com/AhmedOsman101/shellScripts/blob/main/fzf-preview)

@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[fd.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/fd.sh)
+[fd.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/fd.sh)

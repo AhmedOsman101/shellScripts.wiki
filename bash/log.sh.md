@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[log.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/log.sh)
+[log.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/log.sh)

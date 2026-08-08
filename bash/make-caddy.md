@@ -32,4 +32,4 @@ Required Arguments:
 
 ## Source
 
-[make-caddy](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/make-caddy)
+[make-caddy](https://github.com/AhmedOsman101/shellScripts/blob/main/make-caddy)

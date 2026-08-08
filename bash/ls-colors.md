@@ -18,4 +18,4 @@ ls-colors [options] [arguments]
 
 ## Source
 
-[ls-colors](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/ls-colors)
+[ls-colors](https://github.com/AhmedOsman101/shellScripts/blob/main/ls-colors)

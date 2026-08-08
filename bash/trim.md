@@ -33,4 +33,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[trim](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/trim)
+[trim](https://github.com/AhmedOsman101/shellScripts/blob/main/trim)

@@ -16,4 +16,4 @@ collapseTilde [options] [arguments]
 
 ## Source
 
-[collapseTilde](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/collapseTilde)
+[collapseTilde](https://github.com/AhmedOsman101/shellScripts/blob/main/collapseTilde)

@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[kill-process](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/kill-process)
+[kill-process](https://github.com/AhmedOsman101/shellScripts/blob/main/kill-process)

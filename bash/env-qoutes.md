@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[env-qoutes](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/env-qoutes)
+[env-qoutes](https://github.com/AhmedOsman101/shellScripts/blob/main/env-qoutes)

@@ -19,4 +19,4 @@ get-terminal-size
 
 ## Source
 
-[get-terminal-size](https://github.com/AhmedOsman101/shellScripts/tree/main/c)
+[get-terminal-size](https://github.com/AhmedOsman101/shellScripts/blob/main/c/get-terminal-size.c)

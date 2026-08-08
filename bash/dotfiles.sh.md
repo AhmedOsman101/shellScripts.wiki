@@ -22,4 +22,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[dotfiles.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/dotfiles.sh)
+[dotfiles.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/dotfiles.sh)

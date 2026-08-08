@@ -33,4 +33,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[phpfmt](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/phpfmt)
+[phpfmt](https://github.com/AhmedOsman101/shellScripts/blob/main/phpfmt)

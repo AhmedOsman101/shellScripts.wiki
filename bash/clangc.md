@@ -7,7 +7,15 @@ Compiles and optionally runs C files with customizable compiler arguments
 ## Usage
 
 ```bash
-clangc [options] [arguments]
+clangc (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Compiles and optionally runs C files with customizable compiler arguments
+
+Optional Arguments:
+    -c,--compile : Boolean. Compile the files in the current working directory
+    -o,--output v : String. Specify the output file name
+    -a,--compiler_args v[, ...] : Array. Custom compiler arguments. Pass this argument multiple times for multiple values.
+    -q,--quiet : Boolean. Supress all output
 ```
 
 ## Flags & Options
@@ -30,4 +38,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[clangc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/clangc)
+[clangc](https://github.com/AhmedOsman101/shellScripts/blob/main/clangc)

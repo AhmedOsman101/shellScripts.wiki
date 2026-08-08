@@ -17,4 +17,4 @@ daily.sh [options] [arguments]
 
 ## Source
 
-[daily.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/daily.sh)
+[daily.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/daily.sh)

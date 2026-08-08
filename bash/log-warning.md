@@ -16,4 +16,4 @@ log-warning [options] [arguments]
 
 ## Source
 
-[log-warning](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/log-warning)
+[log-warning](https://github.com/AhmedOsman101/shellScripts/blob/main/log-warning)

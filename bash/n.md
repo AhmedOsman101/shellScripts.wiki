@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[n](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/n)
+[n](https://github.com/AhmedOsman101/shellScripts/blob/main/n)

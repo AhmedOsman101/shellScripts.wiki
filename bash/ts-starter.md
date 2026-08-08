@@ -36,4 +36,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[ts-starter](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/ts-starter)
+[ts-starter](https://github.com/AhmedOsman101/shellScripts/blob/main/ts-starter)

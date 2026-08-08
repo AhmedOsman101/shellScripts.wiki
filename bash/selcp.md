@@ -16,4 +16,4 @@ selcp [options] [arguments]
 
 ## Source
 
-[selcp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/selcp)
+[selcp](https://github.com/AhmedOsman101/shellScripts/blob/main/selcp)

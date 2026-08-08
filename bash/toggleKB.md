@@ -17,4 +17,4 @@ toggleKB [options] [arguments]
 
 ## Source
 
-[toggleKB](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/toggleKB)
+[toggleKB](https://github.com/AhmedOsman101/shellScripts/blob/main/toggleKB)

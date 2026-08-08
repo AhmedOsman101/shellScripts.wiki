@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[testfonts](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/external/testfonts)
+[testfonts](https://github.com/AhmedOsman101/shellScripts/blob/main/external/testfonts)

@@ -32,4 +32,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[get-ext](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-ext)
+[get-ext](https://github.com/AhmedOsman101/shellScripts/blob/main/get-ext)

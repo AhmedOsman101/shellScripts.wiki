@@ -42,4 +42,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[piper-say](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/piper-say)
+[piper-say](https://github.com/AhmedOsman101/shellScripts/blob/main/piper-say)

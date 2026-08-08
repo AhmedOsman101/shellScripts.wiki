@@ -16,4 +16,4 @@ strip-ext [options] [arguments]
 
 ## Source
 
-[strip-ext](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/strip-ext)
+[strip-ext](https://github.com/AhmedOsman101/shellScripts/blob/main/strip-ext)

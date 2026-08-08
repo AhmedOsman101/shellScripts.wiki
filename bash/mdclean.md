@@ -33,4 +33,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mdclean](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mdclean)
+[mdclean](https://github.com/AhmedOsman101/shellScripts/blob/main/mdclean)

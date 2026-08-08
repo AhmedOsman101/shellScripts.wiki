@@ -12,9 +12,9 @@ runpy [options] [arguments]
 
 ## Dependencies
 
-- python3
+- uv
 - fd | fdfind (fd-find)
 
 ## Source
 
-[runpy](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/runpy)
+[runpy](https://github.com/AhmedOsman101/shellScripts/blob/main/runpy)

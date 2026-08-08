@@ -35,4 +35,4 @@ Optional Arguments:
 
 ## Source
 
-[document-with-llm](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/document-with-llm)
+[document-with-llm](https://github.com/AhmedOsman101/shellScripts/blob/main/document-with-llm)

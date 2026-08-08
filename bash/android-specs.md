@@ -32,4 +32,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[android-specs](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/android-specs)
+[android-specs](https://github.com/AhmedOsman101/shellScripts/blob/main/android-specs)

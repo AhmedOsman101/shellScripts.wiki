@@ -27,4 +27,4 @@ Optional Arguments:
 
 ## Source
 
-[is-git-repo](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/is-git-repo)
+[is-git-repo](https://github.com/AhmedOsman101/shellScripts/blob/main/is-git-repo)

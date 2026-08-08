@@ -37,4 +37,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[get-unique](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-unique)
+[get-unique](https://github.com/AhmedOsman101/shellScripts/blob/main/get-unique)

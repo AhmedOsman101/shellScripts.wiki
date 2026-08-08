@@ -18,4 +18,4 @@ get-ip [options] [arguments]
 
 ## Source
 
-[get-ip](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-ip)
+[get-ip](https://github.com/AhmedOsman101/shellScripts/blob/main/get-ip)

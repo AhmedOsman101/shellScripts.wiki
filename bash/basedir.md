@@ -31,4 +31,4 @@ No external dependencies.
 
 ## Source
 
-[basedir](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/basedir)
+[basedir](https://github.com/AhmedOsman101/shellScripts/blob/main/basedir)

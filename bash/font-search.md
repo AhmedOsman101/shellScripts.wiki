@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[font-search](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/font-search)
+[font-search](https://github.com/AhmedOsman101/shellScripts/blob/main/font-search)

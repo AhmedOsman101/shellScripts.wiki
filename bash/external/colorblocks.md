@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[colorblocks](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/external/colorblocks)
+[colorblocks](https://github.com/AhmedOsman101/shellScripts/blob/main/external/colorblocks)

@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[get-deps](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-deps)
+[get-deps](https://github.com/AhmedOsman101/shellScripts/blob/main/get-deps)

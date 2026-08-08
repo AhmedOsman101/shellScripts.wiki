@@ -33,4 +33,4 @@ No external dependencies.
 
 ## Source
 
-[spinner.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/spinner.sh)
+[spinner.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/spinner.sh)

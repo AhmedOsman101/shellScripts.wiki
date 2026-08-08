@@ -17,4 +17,4 @@ net-interface [options] [arguments]
 
 ## Source
 
-[net-interface](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/net-interface)
+[net-interface](https://github.com/AhmedOsman101/shellScripts/blob/main/net-interface)

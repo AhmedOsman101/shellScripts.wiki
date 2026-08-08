@@ -14,4 +14,4 @@ eval "$(include "lib/loggers.sh")"
 
 ## Source
 
-[lib/loggers.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/lib/loggers.sh)
+[lib/loggers.sh](https://github.com/AhmedOsman101/shellScripts/blob/main/lib/loggers.sh)

@@ -20,4 +20,4 @@ No external dependencies.
 
 ## Source
 
-[joinarr](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/joinarr)
+[joinarr](https://github.com/AhmedOsman101/shellScripts/blob/main/joinarr)
