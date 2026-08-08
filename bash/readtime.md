@@ -30,4 +30,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[readtime](https://github.com/AhmedOsman101/shellScripts.git/blob/main/readtime)
+[readtime](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/readtime)

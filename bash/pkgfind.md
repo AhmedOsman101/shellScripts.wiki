@@ -38,4 +38,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[pkgfind](https://github.com/AhmedOsman101/shellScripts.git/blob/main/pkgfind)
+[pkgfind](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/pkgfind)

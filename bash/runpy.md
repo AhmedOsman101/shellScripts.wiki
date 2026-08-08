@@ -17,4 +17,4 @@ runpy [options] [arguments]
 
 ## Source
 
-[runpy](https://github.com/AhmedOsman101/shellScripts.git/blob/main/runpy)
+[runpy](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/runpy)

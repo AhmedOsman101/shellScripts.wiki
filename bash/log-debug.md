@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[log-debug](https://github.com/AhmedOsman101/shellScripts.git/blob/main/log-debug)
+[log-debug](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/log-debug)

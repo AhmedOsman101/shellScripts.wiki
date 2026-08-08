@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[get-askpass](https://github.com/AhmedOsman101/shellScripts.git/blob/main/get-askpass)
+[get-askpass](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-askpass)

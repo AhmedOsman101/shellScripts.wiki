@@ -27,4 +27,4 @@ Optional Arguments:
 
 ## Source
 
-[biome-watch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/biome-watch)
+[biome-watch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/biome-watch)

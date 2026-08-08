@@ -37,4 +37,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[loop](https://github.com/AhmedOsman101/shellScripts.git/blob/main/loop)
+[loop](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/loop)

@@ -17,4 +17,4 @@ cpu-usage [options] [arguments]
 
 ## Source
 
-[cpu-usage](https://github.com/AhmedOsman101/shellScripts.git/blob/main/cpu-usage)
+[cpu-usage](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/cpu-usage)

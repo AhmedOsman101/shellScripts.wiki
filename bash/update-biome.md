@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[update-biome](https://github.com/AhmedOsman101/shellScripts.git/blob/main/update-biome)
+[update-biome](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/update-biome)

@@ -20,4 +20,4 @@ No external dependencies.
 
 ## Source
 
-[yes.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/yes.sh)
+[yes.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/yes.sh)

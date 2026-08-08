@@ -35,4 +35,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mkscript](https://github.com/AhmedOsman101/shellScripts.git/blob/main/mkscript)
+[mkscript](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mkscript)

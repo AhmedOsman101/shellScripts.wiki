@@ -54,4 +54,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[oc-manager](https://github.com/AhmedOsman101/shellScripts.git/blob/main/oc-manager)
+[oc-manager](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/oc-manager)

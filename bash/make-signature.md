@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[make-signature](https://github.com/AhmedOsman101/shellScripts.git/blob/main/make-signature)
+[make-signature](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/make-signature)

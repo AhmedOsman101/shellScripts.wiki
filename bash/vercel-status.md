@@ -30,4 +30,4 @@ Optional Arguments:
 
 ## Source
 
-[vercel-status](https://github.com/AhmedOsman101/shellScripts.git/blob/main/vercel-status)
+[vercel-status](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/vercel-status)

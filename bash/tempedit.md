@@ -31,4 +31,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[tempedit](https://github.com/AhmedOsman101/shellScripts.git/blob/main/tempedit)
+[tempedit](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/tempedit)

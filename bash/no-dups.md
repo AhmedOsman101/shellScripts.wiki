@@ -39,4 +39,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[no-dups](https://github.com/AhmedOsman101/shellScripts.git/blob/main/no-dups)
+[no-dups](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/no-dups)

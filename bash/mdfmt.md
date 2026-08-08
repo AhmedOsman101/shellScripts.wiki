@@ -22,4 +22,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mdfmt](https://github.com/AhmedOsman101/shellScripts.git/blob/main/mdfmt)
+[mdfmt](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mdfmt)

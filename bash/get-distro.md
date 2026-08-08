@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[get-distro](https://github.com/AhmedOsman101/shellScripts.git/blob/main/get-distro)
+[get-distro](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/get-distro)

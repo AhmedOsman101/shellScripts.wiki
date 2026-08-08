@@ -18,4 +18,4 @@ net-speed [options] [arguments]
 
 ## Source
 
-[net-speed](https://github.com/AhmedOsman101/shellScripts.git/blob/main/net-speed)
+[net-speed](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/net-speed)

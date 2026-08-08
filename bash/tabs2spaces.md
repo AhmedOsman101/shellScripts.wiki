@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[tabs2spaces](https://github.com/AhmedOsman101/shellScripts.git/blob/main/tabs2spaces)
+[tabs2spaces](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/tabs2spaces)

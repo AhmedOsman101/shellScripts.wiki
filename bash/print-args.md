@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[print-args](https://github.com/AhmedOsman101/shellScripts.git/blob/main/print-args)
+[print-args](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/print-args)

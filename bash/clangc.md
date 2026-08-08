@@ -30,4 +30,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[clangc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/clangc)
+[clangc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/clangc)

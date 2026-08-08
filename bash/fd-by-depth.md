@@ -16,4 +16,4 @@ fd-by-depth [options] [arguments]
 
 ## Source
 
-[fd-by-depth](https://github.com/AhmedOsman101/shellScripts.git/blob/main/fd-by-depth)
+[fd-by-depth](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/fd-by-depth)

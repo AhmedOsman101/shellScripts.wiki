@@ -19,4 +19,4 @@ system-stats [options] [arguments]
 
 ## Source
 
-[system-stats](https://github.com/AhmedOsman101/shellScripts.git/blob/main/system-stats)
+[system-stats](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/system-stats)

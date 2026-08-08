@@ -37,4 +37,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[repeat-it](https://github.com/AhmedOsman101/shellScripts.git/blob/main/repeat-it)
+[repeat-it](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/repeat-it)

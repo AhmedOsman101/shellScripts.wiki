@@ -33,4 +33,4 @@ No external dependencies.
 
 ## Source
 
-[pkg-files](https://github.com/AhmedOsman101/shellScripts.git/blob/main/pkg-files)
+[pkg-files](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/pkg-files)

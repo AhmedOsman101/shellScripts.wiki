@@ -31,4 +31,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[ocr](https://github.com/AhmedOsman101/shellScripts.git/blob/main/ocr)
+[ocr](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/ocr)

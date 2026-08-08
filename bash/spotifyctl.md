@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[spotifyctl](https://github.com/AhmedOsman101/shellScripts.git/blob/main/spotifyctl)
+[spotifyctl](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/spotifyctl)

@@ -17,4 +17,4 @@ ocrshot [options] [arguments]
 
 ## Source
 
-[ocrshot](https://github.com/AhmedOsman101/shellScripts.git/blob/main/ocrshot)
+[ocrshot](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/ocrshot)

@@ -31,4 +31,4 @@ No external dependencies.
 
 ## Source
 
-[rmwhich](https://github.com/AhmedOsman101/shellScripts.git/blob/main/rmwhich)
+[rmwhich](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/rmwhich)

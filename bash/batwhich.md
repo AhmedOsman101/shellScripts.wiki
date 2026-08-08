@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[batwhich](https://github.com/AhmedOsman101/shellScripts.git/blob/main/batwhich)
+[batwhich](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/batwhich)

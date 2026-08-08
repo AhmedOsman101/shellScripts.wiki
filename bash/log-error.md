@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[log-error](https://github.com/AhmedOsman101/shellScripts.git/blob/main/log-error)
+[log-error](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/log-error)

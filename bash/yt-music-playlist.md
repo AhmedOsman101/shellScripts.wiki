@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[yt-music-playlist](https://github.com/AhmedOsman101/shellScripts.git/blob/main/yt-music-playlist)
+[yt-music-playlist](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/yt-music-playlist)

@@ -16,4 +16,4 @@ which-cpp [options] [arguments]
 
 ## Source
 
-[which-cpp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/which-cpp)
+[which-cpp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/which-cpp)

@@ -16,4 +16,4 @@ git_current_branch [options] [arguments]
 
 ## Source
 
-[git_current_branch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/git_current_branch)
+[git_current_branch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/git_current_branch)

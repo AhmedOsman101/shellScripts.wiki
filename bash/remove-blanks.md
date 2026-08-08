@@ -32,4 +32,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[remove-blanks](https://github.com/AhmedOsman101/shellScripts.git/blob/main/remove-blanks)
+[remove-blanks](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/remove-blanks)

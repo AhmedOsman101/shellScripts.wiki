@@ -17,4 +17,4 @@ pkg-install [options] [arguments]
 
 ## Source
 
-[pkg-install](https://github.com/AhmedOsman101/shellScripts.git/blob/main/pkg-install)
+[pkg-install](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/pkg-install)

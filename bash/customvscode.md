@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[customvscode](https://github.com/AhmedOsman101/shellScripts.git/blob/main/customvscode)
+[customvscode](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/customvscode)

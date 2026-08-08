@@ -31,4 +31,4 @@ Optional Arguments:
 
 ## Source
 
-[shellfmt](https://github.com/AhmedOsman101/shellScripts.git/blob/main/shellfmt)
+[shellfmt](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/shellfmt)

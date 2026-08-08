@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[pdfx](https://github.com/AhmedOsman101/shellScripts.git/blob/main/pdfx)
+[pdfx](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/pdfx)

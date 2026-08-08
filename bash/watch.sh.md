@@ -34,4 +34,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[watch.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/watch.sh)
+[watch.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/watch.sh)

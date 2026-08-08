@@ -16,4 +16,4 @@ git-root [options] [arguments]
 
 ## Source
 
-[git-root](https://github.com/AhmedOsman101/shellScripts.git/blob/main/git-root)
+[git-root](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/git-root)

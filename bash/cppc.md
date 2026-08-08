@@ -30,4 +30,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[cppc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/cppc)
+[cppc](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/cppc)

@@ -32,4 +32,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[benchmark](https://github.com/AhmedOsman101/shellScripts.git/blob/main/benchmark)
+[benchmark](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/benchmark)

@@ -35,4 +35,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[switch-branch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/switch-branch)
+[switch-branch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/switch-branch)

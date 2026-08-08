@@ -18,4 +18,4 @@ tuckr-sync [options] [arguments]
 
 ## Source
 
-[tuckr-sync](https://github.com/AhmedOsman101/shellScripts.git/blob/main/tuckr-sync)
+[tuckr-sync](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/tuckr-sync)

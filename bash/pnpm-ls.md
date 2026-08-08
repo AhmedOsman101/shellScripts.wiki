@@ -16,4 +16,4 @@ pnpm-ls [options] [arguments]
 
 ## Source
 
-[pnpm-ls](https://github.com/AhmedOsman101/shellScripts.git/blob/main/pnpm-ls)
+[pnpm-ls](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/pnpm-ls)

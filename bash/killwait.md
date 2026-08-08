@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[killwait](https://github.com/AhmedOsman101/shellScripts.git/blob/main/killwait)
+[killwait](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/killwait)

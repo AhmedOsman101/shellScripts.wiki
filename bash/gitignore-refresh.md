@@ -16,4 +16,4 @@ gitignore-refresh [options] [arguments]
 
 ## Source
 
-[gitignore-refresh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/gitignore-refresh)
+[gitignore-refresh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/gitignore-refresh)

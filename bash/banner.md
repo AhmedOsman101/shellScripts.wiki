@@ -33,4 +33,4 @@ No external dependencies.
 
 ## Source
 
-[banner](https://github.com/AhmedOsman101/shellScripts.git/blob/main/banner)
+[banner](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/banner)

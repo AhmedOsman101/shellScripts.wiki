@@ -20,4 +20,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[viewlines](https://github.com/AhmedOsman101/shellScripts.git/blob/main/viewlines)
+[viewlines](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/viewlines)

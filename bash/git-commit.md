@@ -39,4 +39,4 @@ Optional Arguments:
 
 ## Source
 
-[git-commit](https://github.com/AhmedOsman101/shellScripts.git/blob/main/git-commit)
+[git-commit](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/git-commit)

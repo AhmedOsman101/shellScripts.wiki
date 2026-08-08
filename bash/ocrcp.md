@@ -16,4 +16,4 @@ ocrcp [options] [arguments]
 
 ## Source
 
-[ocrcp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/ocrcp)
+[ocrcp](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/ocrcp)

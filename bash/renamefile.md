@@ -31,4 +31,4 @@ No external dependencies.
 
 ## Source
 
-[renamefile](https://github.com/AhmedOsman101/shellScripts.git/blob/main/renamefile)
+[renamefile](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/renamefile)

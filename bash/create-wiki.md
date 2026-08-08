@@ -35,4 +35,4 @@ No external dependencies.
 
 ## Source
 
-[create-wiki](https://github.com/AhmedOsman101/shellScripts.git/blob/main/create-wiki)
+[create-wiki](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/create-wiki)

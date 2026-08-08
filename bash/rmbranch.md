@@ -16,4 +16,4 @@ rmbranch [options] [arguments]
 
 ## Source
 
-[rmbranch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/rmbranch)
+[rmbranch](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/rmbranch)

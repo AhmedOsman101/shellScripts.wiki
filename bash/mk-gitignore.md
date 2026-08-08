@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[mk-gitignore](https://github.com/AhmedOsman101/shellScripts.git/blob/main/mk-gitignore)
+[mk-gitignore](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/mk-gitignore)

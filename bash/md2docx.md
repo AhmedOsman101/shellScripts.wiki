@@ -21,4 +21,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[md2docx](https://github.com/AhmedOsman101/shellScripts.git/blob/main/md2docx)
+[md2docx](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/md2docx)

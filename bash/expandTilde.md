@@ -16,4 +16,4 @@ expandTilde [options] [arguments]
 
 ## Source
 
-[expandTilde](https://github.com/AhmedOsman101/shellScripts.git/blob/main/expandTilde)
+[expandTilde](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/expandTilde)

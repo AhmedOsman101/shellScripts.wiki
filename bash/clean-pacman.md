@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[clean-pacman](https://github.com/AhmedOsman101/shellScripts.git/blob/main/clean-pacman)
+[clean-pacman](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/clean-pacman)

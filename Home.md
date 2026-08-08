@@ -9,13 +9,13 @@ Welcome to the Scripts Wiki. This wiki documents all bash scripts in the reposit
 
 ## Libraries
 
-| Library                                 | Description                      |
-| --------------------------------------- | -------------------------------- |
-| [lib/cmdarg](lib/cmdarg.md)             | No description                   |
-| [lib/compile](lib/compile.md)           | No description                   |
-| [lib/diff-handler](lib/diff-handler.md) | No description                   |
-| [lib/helpers](lib/helpers.md)           | A collection of helper functions |
-| [lib/loggers](lib/loggers.md)           | No description                   |
+| Library                                      | Description                      |
+| -------------------------------------------- | -------------------------------- |
+| [lib/cmdarg](bash/lib/cmdarg.md)             | No description                   |
+| [lib/compile](bash/lib/compile.md)           | No description                   |
+| [lib/diff-handler](bash/lib/diff-handler.md) | No description                   |
+| [lib/helpers](bash/lib/helpers.md)           | A collection of helper functions |
+| [lib/loggers](bash/lib/loggers.md)           | No description                   |
 
 ## Scripts
 

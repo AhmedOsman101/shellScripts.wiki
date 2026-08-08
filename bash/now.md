@@ -16,4 +16,4 @@ now [options] [arguments]
 
 ## Source
 
-[now](https://github.com/AhmedOsman101/shellScripts.git/blob/main/now)
+[now](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/now)

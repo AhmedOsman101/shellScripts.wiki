@@ -16,4 +16,4 @@ No external dependencies.
 
 ## Source
 
-[fd-all](https://github.com/AhmedOsman101/shellScripts.git/blob/main/fd-all)
+[fd-all](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/fd-all)

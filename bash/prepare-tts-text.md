@@ -28,4 +28,4 @@ Optional Arguments:
 
 ## Source
 
-[prepare-tts-text](https://github.com/AhmedOsman101/shellScripts.git/blob/main/prepare-tts-text)
+[prepare-tts-text](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/prepare-tts-text)

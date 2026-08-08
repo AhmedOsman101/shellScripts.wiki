@@ -37,4 +37,4 @@ This script accepts positional arguments after `--`.
 
 ## Source
 
-[replace.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/replace.sh)
+[replace.sh](https://github.com/AhmedOsman101/shellScripts.git/blob/main/bash/replace.sh)
