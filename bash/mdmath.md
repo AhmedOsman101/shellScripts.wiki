@@ -14,13 +14,15 @@ Usage: mdmath <files>
 
 Optional Arguments:
     -q,--quiet : Boolean. Supress output
+    -j,--jobs v : String. How many threads to use in parallel? (Default "8")
 ```
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description    |
-| ----- | ------- | ------- | -------------- |
-| -q    | --quiet | Boolean | Supress output |
+| Short | Long    | Type    | Description                          |
+| ----- | ------- | ------- | ------------------------------------ |
+| -q    | --quiet | Boolean | Supress output                       |
+| -j?   | --jobs  | String  | How many threads to use in parallel? |
 
 ## Positional Arguments
 

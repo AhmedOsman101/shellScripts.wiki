@@ -37,7 +37,7 @@ This script accepts positional arguments after `--`.
 
 ## Dependencies
 
-No external dependencies.
+- parallel
 
 ## Source
 
