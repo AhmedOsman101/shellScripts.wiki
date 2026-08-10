@@ -7,7 +7,9 @@ Searches for a font in the list of installed fonts
 ## Usage
 
 ```bash
-font-search [options] [arguments]
+font-search (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Searches for a font in the list of installed fonts
 ```
 
 ## Positional Arguments

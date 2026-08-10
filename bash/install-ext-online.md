@@ -7,7 +7,9 @@ Installs VS Code extensions from a JSON file by combining with online extensions
 ## Usage
 
 ```bash
-install-ext-online [options] [arguments]
+install-ext-online (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Installs VS Code extensions from a JSON file by combining with online extensions
 ```
 
 ## Positional Arguments

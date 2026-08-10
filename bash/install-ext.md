@@ -7,7 +7,9 @@ Installs VS Code extensions from .vsix files in a specified directory
 ## Usage
 
 ```bash
-install-ext [options] [arguments]
+install-ext (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Installs VS Code extensions from .vsix files in a specified directory
 ```
 
 ## Positional Arguments

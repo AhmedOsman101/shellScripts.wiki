@@ -2,7 +2,9 @@
 
 ## Description
 
-Creates a Caddy reverse proxy site for local development: writes a site config to /etc/caddy/sites, generates a local TLS certificate with mkcert, adds a /etc/hosts entry, and restarts Caddy to apply it.
+Creates a Caddy reverse proxy site for local development: writes a site
+config to /etc/caddy/sites, generates a local TLS certificate with
+mkcert, adds a /etc/hosts entry, and restarts Caddy to apply it.
 
 ## Usage
 

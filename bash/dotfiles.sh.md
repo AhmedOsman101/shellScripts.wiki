@@ -7,7 +7,9 @@ Selects or specifies a configuration directory from TUCKR_DIR with interactive f
 ## Usage
 
 ```bash
-dotfiles.sh [options] [arguments]
+dotfiles.sh (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Selects or specifies a configuration directory from TUCKR_DIR with interactive filtering
 ```
 
 ## Positional Arguments

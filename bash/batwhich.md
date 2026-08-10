@@ -7,7 +7,9 @@ Displays the source of a script using bat, if it exists
 ## Usage
 
 ```bash
-batwhich [options] [arguments]
+batwhich (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Displays the source of a script using bat, if it exists
 ```
 
 ## Positional Arguments

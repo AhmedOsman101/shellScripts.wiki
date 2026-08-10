@@ -7,7 +7,9 @@ Fixes the arabic fonts configuration
 ## Usage
 
 ```bash
-fix-arabic-fonts [options] [arguments]
+fix-arabic-fonts (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Fixes the arabic fonts configuration
 ```
 
 ## Dependencies

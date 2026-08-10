@@ -7,7 +7,9 @@ Prints the distro's pretty name from `/etc/os-release`.
 ## Usage
 
 ```bash
-get-distro [options] [arguments]
+get-distro (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Prints the distro's pretty name from `/etc/os-release`.
 ```
 
 ## Dependencies

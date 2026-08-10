@@ -7,7 +7,9 @@ Removes pacman/paru cached packages
 ## Usage
 
 ```bash
-clean-pacman [options] [arguments]
+clean-pacman (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Removes pacman/paru cached packages
 ```
 
 ## Dependencies

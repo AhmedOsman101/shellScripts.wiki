@@ -2,12 +2,16 @@
 
 ## Description
 
-Generates a .gitignore file for the current project using various templates. Powered by https://www.gitignore.io
+Generates a .gitignore file for the current project using various templates.
+Powered by https://www.gitignore.io
 
 ## Usage
 
 ```bash
-mk-gitignore [options] [arguments]
+mk-gitignore (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Generates a .gitignore file for the current project using various templates.
+Powered by https://www.gitignore.io
 ```
 
 ## Positional Arguments

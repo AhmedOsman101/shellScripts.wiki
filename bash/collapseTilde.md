@@ -7,7 +7,9 @@ Collapse a tilde ~ into the full path for HOME directory
 ## Usage
 
 ```bash
-collapseTilde [options] [arguments]
+collapseTilde (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Collapse a tilde ~ into the full path for HOME directory
 ```
 
 ## Dependencies

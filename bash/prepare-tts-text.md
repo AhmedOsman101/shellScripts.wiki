@@ -2,7 +2,8 @@
 
 ## Description
 
-Prepare and clean text for text-to-speech Removes markdown symbols, code blocks, and normalizes sentence structure
+Prepare and clean text for text-to-speech
+Removes markdown symbols, code blocks, and normalizes sentence structure
 
 ## Usage
 

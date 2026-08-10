@@ -7,7 +7,9 @@ Prints the current date and time
 ## Usage
 
 ```bash
-now [options] [arguments]
+now (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Prints the current date and time
 ```
 
 ## Dependencies

@@ -7,7 +7,9 @@ Removes a branch locally and remotely
 ## Usage
 
 ```bash
-rmbranch [options] [arguments]
+rmbranch (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+ Removes a branch locally and remotely
 ```
 
 ## Dependencies

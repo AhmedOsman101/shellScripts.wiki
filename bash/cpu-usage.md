@@ -7,7 +7,9 @@ Displays cpu usage percentage
 ## Usage
 
 ```bash
-cpu-usage [options] [arguments]
+cpu-usage (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Displays cpu usage percentage
 ```
 
 ## Dependencies

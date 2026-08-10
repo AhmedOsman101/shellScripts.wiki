@@ -2,7 +2,8 @@
 
 ## Description
 
-Replaces LaTeX math delimiters with Obsidian's delimiters in a given file Usage: mdmath <files>
+Replaces LaTeX math delimiters with Obsidian's delimiters in a given file
+Usage: mdmath <files>
 
 ## Usage
 

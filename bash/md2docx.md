@@ -7,7 +7,9 @@ Converts a Markdown file to DOCX using pandoc, optionally applying a reference t
 ## Usage
 
 ```bash
-md2docx [options] [arguments]
+md2docx (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Converts a Markdown file to DOCX using pandoc, optionally applying a reference template from MRT, with success and error logging
 ```
 
 ## Positional Arguments

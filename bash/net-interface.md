@@ -7,7 +7,9 @@ Retrieves the active network interface by checking the route to external IPs
 ## Usage
 
 ```bash
-net-interface [options] [arguments]
+net-interface (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Retrieves the active network interface by checking the route to external IPs
 ```
 
 ## Dependencies

@@ -7,7 +7,9 @@ Tries to kill a window gracefully then forcefully
 ## Usage
 
 ```bash
-kill-window [options] [arguments]
+kill-window (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Tries to kill a window gracefully then forcefully
 ```
 
 ## Dependencies

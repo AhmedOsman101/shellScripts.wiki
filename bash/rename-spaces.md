@@ -7,7 +7,9 @@ Replaces all spaces in file names to underscores (\_)
 ## Usage
 
 ```bash
-rename-spaces [options] [arguments]
+rename-spaces (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Replaces all spaces in file names to underscores (_)
 ```
 
 ## Dependencies

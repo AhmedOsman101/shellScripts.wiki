@@ -7,7 +7,9 @@ Moves TTF and OTF fonts from ~/fonts to system font directories and refreshes th
 ## Usage
 
 ```bash
-load-fonts [options] [arguments]
+load-fonts (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Moves TTF and OTF fonts from ~/fonts to system font directories and refreshes the font cache
 ```
 
 ## Dependencies

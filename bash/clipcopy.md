@@ -7,7 +7,9 @@ Copies input text or arguments to the system clipboard using available clipboard
 ## Usage
 
 ```bash
-clipcopy [options] [arguments]
+clipcopy (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Copies input text or arguments to the system clipboard using available clipboard tools.
 ```
 
 ## Positional Arguments

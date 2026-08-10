@@ -7,7 +7,9 @@ Joins text using a given separator
 ## Usage
 
 ```bash
-joinarr [options] [arguments]
+joinarr (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Joins text using a given separator
 ```
 
 ## Positional Arguments

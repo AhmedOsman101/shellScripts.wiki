@@ -7,7 +7,9 @@ Downloads VS Code extensions as .vsix files from a JSON file
 ## Usage
 
 ```bash
-down-ext-file [options] [arguments]
+down-ext-file (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Downloads VS Code extensions as .vsix files from a JSON file
 ```
 
 ## Positional Arguments

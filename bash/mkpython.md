@@ -7,7 +7,9 @@ Creates a Python project using `uv` with a corresponding shell script wrapper.
 ## Usage
 
 ```bash
-mkpython [options] [arguments]
+mkpython (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Creates a Python project using `uv` with a corresponding shell script wrapper.
 ```
 
 ## Positional Arguments

@@ -7,7 +7,9 @@ Extracts a script's description
 ## Usage
 
 ```bash
-get-desc [options] [arguments]
+get-desc (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Extracts a script's description
 ```
 
 ## Positional Arguments

@@ -7,7 +7,9 @@ Refreshes Git repository by removing cached files and recommitting to apply upda
 ## Usage
 
 ```bash
-gitignore-refresh [options] [arguments]
+gitignore-refresh (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Refreshes Git repository by removing cached files and recommitting to apply updated .gitignore
 ```
 
 ## Dependencies

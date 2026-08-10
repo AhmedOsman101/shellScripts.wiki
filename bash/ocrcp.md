@@ -7,7 +7,9 @@ OCR an image and copy the result to clipboard
 ## Usage
 
 ```bash
-ocrcp [options] [arguments]
+ocrcp (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+OCR an image and copy the result to clipboard
 ```
 
 ## Dependencies

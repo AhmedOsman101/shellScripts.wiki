@@ -7,7 +7,9 @@ Parses exported color variables from a Zsh config and displays their names with 
 ## Usage
 
 ```bash
-ls-colors [options] [arguments]
+ls-colors (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Parses exported color variables from a Zsh config and displays their names with the corresponding color
 ```
 
 ## Dependencies

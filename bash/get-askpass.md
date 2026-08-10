@@ -7,7 +7,9 @@ Returns a suitable askpass program for `sudo -A`
 ## Usage
 
 ```bash
-get-askpass [options] [arguments]
+get-askpass (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Returns a suitable askpass program for `sudo -A`
 ```
 
 ## Dependencies

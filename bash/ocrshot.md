@@ -2,12 +2,16 @@
 
 ## Description
 
-Screen OCR: select a region, copy extracted text to clipboard. Related script: ocr, ocrcp
+Screen OCR: select a region, copy extracted text to clipboard.
+Related script: ocr, ocrcp
 
 ## Usage
 
 ```bash
-ocrshot [options] [arguments]
+ocrshot (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Screen OCR: select a region, copy extracted text to clipboard.
+Related script: ocr, ocrcp
 ```
 
 ## Dependencies

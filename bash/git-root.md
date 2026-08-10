@@ -7,7 +7,9 @@ Displays the root directory of the current Git repository
 ## Usage
 
 ```bash
-git-root [options] [arguments]
+git-root (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Displays the root directory of the current Git repository
 ```
 
 ## Dependencies

@@ -7,7 +7,9 @@ Generates a standardized script signature block with ASCII title, description, a
 ## Usage
 
 ```bash
-make-signature [options] [arguments]
+make-signature (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Generates a standardized script signature block with ASCII title, description, and dependency list using toilet
 ```
 
 ## Positional Arguments

@@ -7,7 +7,9 @@ Sync all top-level Tuckr packages
 ## Usage
 
 ```bash
-tuckr-sync [options] [arguments]
+tuckr-sync (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Sync all top-level Tuckr packages
 ```
 
 ## Dependencies

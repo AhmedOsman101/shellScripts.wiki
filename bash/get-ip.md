@@ -7,7 +7,9 @@ Retrieves the IP address of the active network interface
 ## Usage
 
 ```bash
-get-ip [options] [arguments]
+get-ip (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Retrieves the IP address of the active network interface
 ```
 
 ## Dependencies

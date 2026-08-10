@@ -7,7 +7,9 @@ Copies the contents of a file to the clipboard.
 ## Usage
 
 ```bash
-copycat [options] [arguments]
+copycat (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Copies the contents of a file to the clipboard.
 ```
 
 ## Positional Arguments

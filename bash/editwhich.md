@@ -7,7 +7,9 @@ Opens a command's source file in the specified or default editor
 ## Usage
 
 ```bash
-editwhich [options] [arguments]
+editwhich (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Opens a command's source file in the specified or default editor
 ```
 
 ## Positional Arguments

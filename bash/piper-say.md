@@ -2,7 +2,9 @@
 
 ## Description
 
-Text-to-speech script using Piper TTS and mpv Supports Pandoc input, Markdown, Word, PDF, HTML, URLs, and raw text Can pipe audio live or save to WAV
+Text-to-speech script using Piper TTS and mpv
+Supports Pandoc input, Markdown, Word, PDF, HTML, URLs, and raw text
+Can pipe audio live or save to WAV
 
 ## Usage
 

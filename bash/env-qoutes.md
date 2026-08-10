@@ -7,7 +7,9 @@ Wraps all values inside a .env file with double qoutes for clarity
 ## Usage
 
 ```bash
-env-qoutes [options] [arguments]
+env-qoutes (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Wraps all values inside a .env file with double qoutes for clarity
 ```
 
 ## Positional Arguments

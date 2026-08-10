@@ -7,7 +7,9 @@ Monitors and displays the network download and upload speeds in Kbps for the act
 ## Usage
 
 ```bash
-net-speed [options] [arguments]
+net-speed (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Monitors and displays the network download and upload speeds in Kbps for the active network interface
 ```
 
 ## Dependencies

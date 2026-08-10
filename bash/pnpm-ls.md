@@ -7,7 +7,9 @@ List globally installed pnpm packages
 ## Usage
 
 ```bash
-pnpm-ls [options] [arguments]
+pnpm-ls (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+List globally installed pnpm packages
 ```
 
 ## Dependencies

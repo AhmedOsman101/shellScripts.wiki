@@ -7,8 +7,19 @@ Formats Markdown files using Prettier; auto-discovers files with fd or formats g
 ## Usage
 
 ```bash
-mdfmt [options] [arguments]
+mdfmt (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Formats Markdown files using Prettier; auto-discovers files with fd or formats given .md/.markdown files
+
+Optional Arguments:
+    -j,--jobs v : String. How many threads to use in parallel? (Default "8")
 ```
+
+## Flags & Options
+
+| Short | Long   | Type   | Description                          |
+| ----- | ------ | ------ | ------------------------------------ |
+| -j?   | --jobs | String | How many threads to use in parallel? |
 
 ## Positional Arguments
 

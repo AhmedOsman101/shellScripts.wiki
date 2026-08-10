@@ -7,7 +7,9 @@ Creates or moves configuration directories for an app; interacts with the user t
 ## Usage
 
 ```bash
-mkconf [options] [arguments]
+mkconf (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Creates or moves configuration directories for an app; interacts with the user to confirm actions and manage directories
 ```
 
 ## Positional Arguments

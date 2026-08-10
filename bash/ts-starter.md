@@ -2,7 +2,8 @@
 
 ## Description
 
-Starter kit for typescript projects with formatter, editorconfig, and pre-commit hooks. Bootstrap typescript projects quickly, installs biome, husky, and editorconfig
+Starter kit for typescript projects with formatter, editorconfig, and pre-commit hooks.
+Bootstrap typescript projects quickly, installs biome, husky, and editorconfig
 
 ## Usage
 

@@ -7,7 +7,9 @@ Toggle keyboard layout between us and eg
 ## Usage
 
 ```bash
-toggleKB [options] [arguments]
+toggleKB (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Toggle keyboard layout between us and eg
 ```
 
 ## Dependencies

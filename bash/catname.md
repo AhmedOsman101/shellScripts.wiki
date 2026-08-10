@@ -7,7 +7,9 @@ Spits out file names' and their content
 ## Usage
 
 ```bash
-catname [options] [arguments]
+catname (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Spits out file names' and their content
 ```
 
 ## Positional Arguments

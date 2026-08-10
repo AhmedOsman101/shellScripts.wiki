@@ -7,7 +7,9 @@ Install AUR packages interactively using fzf and paru
 ## Usage
 
 ```bash
-aur-install [options] [arguments]
+aur-install (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Install AUR packages interactively using fzf and paru
 ```
 
 ## Dependencies
