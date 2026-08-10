@@ -9,7 +9,7 @@ A collection of helper functions
 Include this library in your script:
 
 ```bash
-eval "$(include "lib/helpers.sh")"
+source "$(include "lib/helpers.sh")"
 ```
 
 ## Source

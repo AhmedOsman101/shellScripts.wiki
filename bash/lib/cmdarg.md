@@ -9,7 +9,7 @@ _No description available._
 Include this library in your script:
 
 ```bash
-eval "$(include "lib/cmdarg.sh")"
+source "$(include "lib/cmdarg.sh")"
 ```
 
 ## Source

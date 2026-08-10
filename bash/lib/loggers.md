@@ -9,7 +9,7 @@ _No description available._
 Include this library in your script:
 
 ```bash
-eval "$(include "lib/loggers.sh")"
+source "$(include "lib/loggers.sh")"
 ```
 
 ## Source
