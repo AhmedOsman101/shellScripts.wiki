@@ -18,6 +18,7 @@ Optional Arguments:
     -p,--provider v : String. LLM provider (opencode, pi, claude) (Default "pi")
     -m,--model v : String. LLM model to use
     -v,--verbose : Boolean. Enable verbose output
+    -j,--jobs v : String. How many threads to use in parallel? (Default "8")
 ```
 
 ## Flags & Options
@@ -30,6 +31,7 @@ Optional Arguments:
 | -p?   | --provider | String  | LLM provider (opencode, pi, claude)                |
 | -m?   | --model    | String  | LLM model to use                                   |
 | -v    | --verbose  | Boolean | Enable verbose output                              |
+| -j?   | --jobs     | String  | How many threads to use in parallel?               |
 
 ## Positional Arguments
 
