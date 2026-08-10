@@ -34,7 +34,7 @@ This script accepts positional arguments after `--`.
 ## Dependencies
 
 - g++ (gcc)
-- xxh3sum (xxhash) | xxhsum (xxhash)
+- xxh3sum (xxhash) | xxhsum (xxhash) | sha1sum (coreutils)
 
 ## Source
 

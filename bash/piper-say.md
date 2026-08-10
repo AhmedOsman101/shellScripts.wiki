@@ -41,6 +41,7 @@ This script accepts positional arguments after `--`.
 
 - piper-tts (piper-tts-git) | piper-tts
 - aplay | mpv
+- b2sum (coreutils)
 
 ## Source
 

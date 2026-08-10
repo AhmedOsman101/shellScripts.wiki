@@ -40,6 +40,7 @@ This script accepts positional arguments after `--`.
 ## Dependencies
 
 - parallel
+- xxh3sum (xxhash) | xxhsum (xxhash) | sha1sum (coreutils)
 
 ## Source
 

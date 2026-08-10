@@ -32,6 +32,7 @@ Optional Arguments:
 ## Dependencies
 
 - opencode | pi | claude
+- xxh3sum (xxhash) | xxhsum (xxhash) | sha1sum (coreutils)
 
 ## Source
 
