@@ -2,13 +2,28 @@
 
 ## Description
 
-Links all executable scripts (excluding specified paths) into ~/.local/bin/scripts
+Verifies the scripts repo setup and wires the path hook into shell configs
 
 ## Usage
 
 ```bash
-init.sh [options] [arguments]
+init.sh (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
+
+Verifies the scripts repo setup and wires the path hook into shell configs
+
+Optional Arguments:
+    -s,--shells v[, ...] : Array. Shell config(s) to install into. Pass this argument multiple times for multiple values.
+
+Environment Variables:
+  SCRIPTS_DIR                      - Source repo path (default: ~/scripts)
+  SCRIPTS_HOOK_EXCLUDE             - Space-separated exclusion patterns (default: .git .venv venv node_modules)
 ```
+
+## Flags & Options
+
+| Short | Long     | Type  | Description                                              |
+| ----- | -------- | ----- | -------------------------------------------------------- |
+| -s?[] | --shells | Array | cmdarg "s?[]" "shells" 'Shell config(s) to install into' |
 
 ## Dependencies
 
