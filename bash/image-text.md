@@ -26,16 +26,16 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long         | Type   | Description                         |
-| ----- | ------------ | ------ | ----------------------------------- |
-| -w?   | --width      | String | The image's width in pixels         |
-| -t?   | --height     | String | The image's height in pixels        |
-| -b?   | --background | String | Background color                    |
-| -f?   | --foreground | String | Text color                          |
-| -s?   | --font-size  | String | Text font size (points)             |
-| -e?   | --extension  | String | The image's extension               |
-| -n?   | --name       | String | The image's name                    |
-| -m    | --message    | String | The text to be written on the image |
+| Short | Long         | Type   | Required | Description                         |
+| ----- | ------------ | ------ | -------- | ----------------------------------- |
+| -w    | --width      | String | Optional | The image's width in pixels         |
+| -t    | --height     | String | Optional | The image's height in pixels        |
+| -b    | --background | String | Optional | Background color                    |
+| -f    | --foreground | String | Optional | Text color                          |
+| -s    | --font-size  | String | Optional | Text font size (points)             |
+| -e    | --extension  | String | Optional | The image's extension               |
+| -n    | --name       | String | Optional | The image's name                    |
+| -m    | --message    | String | Required | The text to be written on the image |
 
 ## Positional Arguments
 

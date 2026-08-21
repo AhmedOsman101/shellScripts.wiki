@@ -21,13 +21,13 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description                                   |
-| ----- | ------- | ------- | --------------------------------------------- |
-| -a    | --ai    | Boolean | Use AI to generate the message                |
-| -y    | --yes   | Boolean | Answer yes to all the prompts                 |
-| -l    | --local | Boolean | Commit changes without confirmation (no push) |
-| -p    | --push  | Boolean | Commit and push without confirmation          |
-| -e    | --edit  | Boolean | Edit the message before committing            |
+| Short | Long    | Type    | Required | Description                                   |
+| ----- | ------- | ------- | -------- | --------------------------------------------- |
+| -a    | --ai    | Boolean | Optional | Use AI to generate the message                |
+| -y    | --yes   | Boolean | Optional | Answer yes to all the prompts                 |
+| -l    | --local | Boolean | Optional | Commit changes without confirmation (no push) |
+| -p    | --push  | Boolean | Optional | Commit and push without confirmation          |
+| -e    | --edit  | Boolean | Optional | Edit the message before committing            |
 
 ## Dependencies
 

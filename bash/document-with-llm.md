@@ -21,13 +21,13 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Description                         |
-| ----- | ---------- | ------- | ----------------------------------- |
-| -d?   | --dir      | String  | Wiki directory                      |
-| -p?   | --provider | String  | LLM provider (opencode, pi, claude) |
-| -m?   | --model    | String  | LLM model to use                    |
-| -f    | --force    | Boolean | Overwrite existing pages            |
-| -v    | --verbose  | Boolean | Enable verbose output               |
+| Short | Long       | Type    | Required | Description                         |
+| ----- | ---------- | ------- | -------- | ----------------------------------- |
+| -d    | --dir      | String  | Optional | Wiki directory                      |
+| -p    | --provider | String  | Optional | LLM provider (opencode, pi, claude) |
+| -m    | --model    | String  | Optional | LLM model to use                    |
+| -f    | --force    | Boolean | Optional | Overwrite existing pages            |
+| -v    | --verbose  | Boolean | Optional | Enable verbose output               |
 
 ## Dependencies
 

@@ -23,15 +23,15 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Description                                        |
-| ----- | ---------- | ------- | -------------------------------------------------- |
-| -d?   | --dir      | String  | Wiki directory                                     |
-| -f    | --force    | Boolean | Overwrite existing pages                           |
-| -a    | --all      | Boolean | Also generate pages for non-bash scripts using LLM |
-| -p?   | --provider | String  | LLM provider (opencode, pi, claude)                |
-| -m?   | --model    | String  | LLM model to use                                   |
-| -v    | --verbose  | Boolean | Enable verbose output                              |
-| -j?   | --jobs     | String  | How many threads to use in parallel?               |
+| Short | Long       | Type    | Required | Description                                        |
+| ----- | ---------- | ------- | -------- | -------------------------------------------------- |
+| -d    | --dir      | String  | Optional | Wiki directory                                     |
+| -f    | --force    | Boolean | Optional | Overwrite existing pages                           |
+| -a    | --all      | Boolean | Optional | Also generate pages for non-bash scripts using LLM |
+| -p    | --provider | String  | Optional | LLM provider (opencode, pi, claude)                |
+| -m    | --model    | String  | Optional | LLM model to use                                   |
+| -v    | --verbose  | Boolean | Optional | Enable verbose output                              |
+| -j    | --jobs     | String  | Optional | How many threads to use in parallel?               |
 
 ## Positional Arguments
 

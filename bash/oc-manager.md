@@ -31,16 +31,16 @@ Subcommands:
 
 ## Flags & Options
 
-| Short | Long          | Type    | Description                                                   |
-| ----- | ------------- | ------- | ------------------------------------------------------------- |
-| -c?[] | --corsDomains | Array   | Additional domains to allow for CORS                          |
-| -d?   | --mdnsDomain  | String  | custom domain name for mDNS service (default: opencode.local) |
-| -m    | --mdns        | Boolean | enable mDNS service discovery (defaults hostname: 0.0.0.0)    |
-| -n?   | --hostname    | String  | Which hostname to listen on (default: 127.0.0.1)              |
-| -p?   | --port        | String  | Which port to listen on                                       |
-| -r    | --pure        | Boolean | Run without external plugins                                  |
-| -s?   | --password    | String  | Add a password to your server                                 |
-| -u?   | --username    | String  | Which username to use (default: opencode)                     |
+| Short | Long          | Type    | Required | Description                                                   |
+| ----- | ------------- | ------- | -------- | ------------------------------------------------------------- |
+| -c    | --corsDomains | Array   | Optional | Additional domains to allow for CORS                          |
+| -d    | --mdnsDomain  | String  | Optional | custom domain name for mDNS service (default: opencode.local) |
+| -m    | --mdns        | Boolean | Optional | enable mDNS service discovery (defaults hostname: 0.0.0.0)    |
+| -n    | --hostname    | String  | Optional | Which hostname to listen on (default: 127.0.0.1)              |
+| -p    | --port        | String  | Optional | Which port to listen on                                       |
+| -r    | --pure        | Boolean | Optional | Run without external plugins                                  |
+| -s    | --password    | String  | Optional | Add a password to your server                                 |
+| -u    | --username    | String  | Optional | Which username to use (default: opencode)                     |
 
 ## Positional Arguments
 

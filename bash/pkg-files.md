@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long          | Type    | Description                      |
-| ----- | ------------- | ------- | -------------------------------- |
-| -a    | --all         | Boolean | Shows both directories and files |
-| -d    | --directories | Boolean | Show directories only            |
+| Short | Long          | Type    | Required | Description                      |
+| ----- | ------------- | ------- | -------- | -------------------------------- |
+| -a    | --all         | Boolean | Optional | Shows both directories and files |
+| -d    | --directories | Boolean | Optional | Show directories only            |
 
 ## Positional Arguments
 

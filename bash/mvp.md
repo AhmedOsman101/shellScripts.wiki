@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long          | Type    | Description                    |
-| ----- | ------------- | ------- | ------------------------------ |
-| -f    | --force       | Boolean | Overwrite without confirmation |
-| -i    | --interactive | Boolean | Confirm before overwriting     |
+| Short | Long          | Type    | Required | Description                    |
+| ----- | ------------- | ------- | -------- | ------------------------------ |
+| -f    | --force       | Boolean | Optional | Overwrite without confirmation |
+| -i    | --interactive | Boolean | Optional | Confirm before overwriting     |
 
 ## Positional Arguments
 

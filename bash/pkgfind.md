@@ -20,12 +20,12 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long      | Type    | Description                                                  |
-| ----- | --------- | ------- | ------------------------------------------------------------ |
-| -o    | --online  | Boolean | Search online instead of installed packages                  |
-| -l    | --local   | Boolean | Search in installed packages, no prompt for searching online |
-| -v    | --version | Boolean | Display the package version                                  |
-| -m?   | --manager | String  | Which package manager to use (paru, pacman, yay)             |
+| Short | Long      | Type    | Required | Description                                                  |
+| ----- | --------- | ------- | -------- | ------------------------------------------------------------ |
+| -o    | --online  | Boolean | Optional | Search online instead of installed packages                  |
+| -l    | --local   | Boolean | Optional | Search in installed packages, no prompt for searching online |
+| -v    | --version | Boolean | Optional | Display the package version                                  |
+| -m    | --manager | String  | Optional | Which package manager to use (paru, pacman, yay)             |
 
 ## Positional Arguments
 

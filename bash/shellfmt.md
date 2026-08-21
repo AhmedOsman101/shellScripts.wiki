@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Description                                          |
-| ----- | ---------- | ------- | ---------------------------------------------------- |
-| -i    | --in-place | Boolean | Edit file in place                                   |
-| -f?   | --file     | String  | Path to shell script file (default: read from stdin) |
+| Short | Long       | Type    | Required | Description                                          |
+| ----- | ---------- | ------- | -------- | ---------------------------------------------------- |
+| -i    | --in-place | Boolean | Optional | Edit file in place                                   |
+| -f    | --file     | String  | Optional | Path to shell script file (default: read from stdin) |
 
 ## Dependencies
 

@@ -22,10 +22,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                         |
-| ----- | -------- | ------- | ----------------------------------- |
-| -f?[] | --files  | Array   | Files to perform replace on         |
-| -b    | --backup | Boolean | Have a backup of the original files |
+| Short | Long     | Type    | Required | Description                         |
+| ----- | -------- | ------- | -------- | ----------------------------------- |
+| -f    | --files  | Array   | Optional | Files to perform replace on         |
+| -b    | --backup | Boolean | Optional | Have a backup of the original files |
 
 ## Positional Arguments
 

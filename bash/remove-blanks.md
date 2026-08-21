@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                                     |
-| ----- | -------- | ------- | ----------------------------------------------- |
-| -b    | --backup | Boolean | Creates a backup .bak file of the original file |
+| Short | Long     | Type    | Required | Description                                     |
+| ----- | -------- | ------- | -------- | ----------------------------------------------- |
+| -b    | --backup | Boolean | Optional | Creates a backup .bak file of the original file |
 
 ## Positional Arguments
 

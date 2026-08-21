@@ -12,7 +12,7 @@ log-warning [options] [arguments]
 
 ## Dependencies
 
-- tput
+No external dependencies.
 
 ## Source
 

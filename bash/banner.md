@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type   | Description                                                                       |
-| ----- | ------- | ------ | --------------------------------------------------------------------------------- |
-| -f?   | --frame | String | Symbol to use for the banner frame                                                |
-| -c?   | --color | String | Color of the banner (black, red, green, yellow, blue, magenta, cyan, white, gray) |
+| Short | Long    | Type   | Required | Description                                                                       |
+| ----- | ------- | ------ | -------- | --------------------------------------------------------------------------------- |
+| -f    | --frame | String | Optional | Symbol to use for the banner frame                                                |
+| -c    | --color | String | Optional | Color of the banner (black, red, green, yellow, blue, magenta, cyan, white, gray) |
 
 ## Positional Arguments
 

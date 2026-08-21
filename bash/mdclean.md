@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description                          |
-| ----- | ------- | ------- | ------------------------------------ |
-| -q    | --quiet | Boolean | Supress output                       |
-| -j?   | --jobs  | String  | How many threads to use in parallel? |
+| Short | Long    | Type    | Required | Description                          |
+| ----- | ------- | ------- | -------- | ------------------------------------ |
+| -q    | --quiet | Boolean | Optional | Supress output                       |
+| -j    | --jobs  | String  | Optional | How many threads to use in parallel? |
 
 ## Positional Arguments
 

@@ -25,13 +25,13 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                   |
-| ----- | -------- | ------- | ----------------------------- |
-| -l    | --list   | Boolean | Lists available voices        |
-| -v?   | --voice  | String  | The voice to use              |
-| -o?   | --output | String  | Optional output WAV file path |
-| -y    | --yes    | Boolean | Answer all questions with yes |
-| -c    | --clear  | Boolean | Clears the cache directory    |
+| Short | Long     | Type    | Required | Description                   |
+| ----- | -------- | ------- | -------- | ----------------------------- |
+| -l    | --list   | Boolean | Optional | Lists available voices        |
+| -v    | --voice  | String  | Optional | The voice to use              |
+| -o    | --output | String  | Optional | Optional output WAV file path |
+| -y    | --yes    | Boolean | Optional | Answer all questions with yes |
+| -c    | --clear  | Boolean | Optional | Clears the cache directory    |
 
 ## Positional Arguments
 

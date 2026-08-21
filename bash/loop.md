@@ -21,11 +21,11 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long         | Type    | Description                           |
-| ----- | ------------ | ------- | ------------------------------------- |
-| -c    | --clear      | Boolean | Clear the output after each iteration |
-| -d?   | --delay      | String  | Delay in seconds between iterations   |
-| -n    | --iterations | String  | Number of iterations                  |
+| Short | Long         | Type    | Required | Description                           |
+| ----- | ------------ | ------- | -------- | ------------------------------------- |
+| -c    | --clear      | Boolean | Optional | Clear the output after each iteration |
+| -d    | --delay      | String  | Optional | Delay in seconds between iterations   |
+| -n    | --iterations | String  | Required | Number of iterations                  |
 
 ## Positional Arguments
 

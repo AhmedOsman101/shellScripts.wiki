@@ -19,9 +19,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long            | Type   | Description              |
-| ----- | --------------- | ------ | ------------------------ |
-| -b?   | --biome-version | String | Biome version to install |
+| Short | Long            | Type   | Required | Description              |
+| ----- | --------------- | ------ | -------- | ------------------------ |
+| -b    | --biome-version | String | Optional | Biome version to install |
 
 ## Positional Arguments
 

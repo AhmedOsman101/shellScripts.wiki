@@ -19,11 +19,11 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description                                                             |
-| ----- | ------- | ------- | ----------------------------------------------------------------------- |
-| -t    | --temp  | Boolean | Creates the script at /tmp and copies its name to clipboard             |
-| -f?   | --file  | String  | Creates the script with the given name in the current working directory |
-| -q    | --quiet | Boolean | Supress stdout                                                          |
+| Short | Long    | Type    | Required | Description                                                             |
+| ----- | ------- | ------- | -------- | ----------------------------------------------------------------------- |
+| -t    | --temp  | Boolean | Optional | Creates the script at /tmp and copies its name to clipboard             |
+| -f    | --file  | String  | Optional | Creates the script with the given name in the current working directory |
+| -q    | --quiet | Boolean | Optional | Supress stdout                                                          |
 
 ## Positional Arguments
 

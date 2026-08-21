@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description              |
-| ----- | ------- | ------- | ------------------------ |
-| -s    | --short | Boolean | Show only essential info |
+| Short | Long    | Type    | Required | Description              |
+| ----- | ------- | ------- | -------- | ------------------------ |
+| -s    | --short | Boolean | Optional | Show only essential info |
 
 ## Positional Arguments
 

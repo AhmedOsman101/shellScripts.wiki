@@ -19,11 +19,11 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long              | Type    | Description                                                                              |
-| ----- | ----------------- | ------- | ---------------------------------------------------------------------------------------- |
-| -s    | --summary         | Boolean | Change the reporter type to summary                                                      |
-| -u    | --unsafe          | Boolean | Apply unsafe fixes                                                                       |
-| -m?   | --max-diagnostics | String  | Limit the amount of diagnostics displayed. When 'none' is provided, the limit is lifted. |
+| Short | Long              | Type    | Required | Description                                                                              |
+| ----- | ----------------- | ------- | -------- | ---------------------------------------------------------------------------------------- |
+| -s    | --summary         | Boolean | Optional | Change the reporter type to summary                                                      |
+| -u    | --unsafe          | Boolean | Optional | Apply unsafe fixes                                                                       |
+| -m    | --max-diagnostics | String  | Optional | Limit the amount of diagnostics displayed. When 'none' is provided, the limit is lifted. |
 
 ## Positional Arguments
 

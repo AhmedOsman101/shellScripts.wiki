@@ -21,13 +21,13 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long        | Type   | Description                  |
-| ----- | ----------- | ------ | ---------------------------- |
-| -w?   | --width     | String | The image's width in pixels  |
-| -t?   | --height    | String | The image's height in pixels |
-| -c?   | --color     | String | The image's color            |
-| -e?   | --extension | String | The image's extension        |
-| -n?   | --name      | String | The image's name             |
+| Short | Long        | Type   | Required | Description                  |
+| ----- | ----------- | ------ | -------- | ---------------------------- |
+| -w    | --width     | String | Optional | The image's width in pixels  |
+| -t    | --height    | String | Optional | The image's height in pixels |
+| -c    | --color     | String | Optional | The image's color            |
+| -e    | --extension | String | Optional | The image's extension        |
+| -n    | --name      | String | Optional | The image's name             |
 
 ## Dependencies
 

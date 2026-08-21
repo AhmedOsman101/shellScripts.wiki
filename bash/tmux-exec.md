@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type    | Description                                                    |
-| ----- | ------- | ------- | -------------------------------------------------------------- | --- |
-| -k    | --kill  | Boolean | Kills all processes with confirmation                          |
-| -f    | --force | Boolean | Force kill all process without confirmation (works with --kill | -k) |
+| Short | Long    | Type    | Required | Description                                                    |
+| ----- | ------- | ------- | -------- | -------------------------------------------------------------- | --- |
+| -k    | --kill  | Boolean | Optional | Kills all processes with confirmation                          |
+| -f    | --force | Boolean | Optional | Force kill all process without confirmation (works with --kill | -k) |
 
 ## Positional Arguments
 

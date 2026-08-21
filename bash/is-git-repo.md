@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long   | Type    | Description                                                             |
-| ----- | ------ | ------- | ----------------------------------------------------------------------- |
-| -s    | --safe | Boolean | Wether to exit with non-zero code or to kill the parent process as well |
+| Short | Long   | Type    | Required | Description                                                             |
+| ----- | ------ | ------- | -------- | ----------------------------------------------------------------------- |
+| -s    | --safe | Boolean | Optional | Wether to exit with non-zero code or to kill the parent process as well |
 
 ## Dependencies
 

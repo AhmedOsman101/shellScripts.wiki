@@ -20,10 +20,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type   | Description                                             |
-| ----- | ---------- | ------ | ------------------------------------------------------- |
-| -l    | --limit    | String | The limit to trunc the string                           |
-| -e?   | --ellipsis | String | The character to add if the string is longer than limit |
+| Short | Long       | Type   | Required | Description                                             |
+| ----- | ---------- | ------ | -------- | ------------------------------------------------------- |
+| -l    | --limit    | String | Required | The limit to trunc the string                           |
+| -e    | --ellipsis | String | Optional | The character to add if the string is longer than limit |
 
 ## Positional Arguments
 

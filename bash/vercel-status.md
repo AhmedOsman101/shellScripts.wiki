@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type   | Description                                                                |
-| ----- | ------- | ------ | -------------------------------------------------------------------------- |
-| -l?   | --limit | String | Limit the number of deployments to show, defaults to the latest deployment |
+| Short | Long    | Type   | Required | Description                                                                |
+| ----- | ------- | ------ | -------- | -------------------------------------------------------------------------- |
+| -l    | --limit | String | Optional | Limit the number of deployments to show, defaults to the latest deployment |
 
 ## Dependencies
 

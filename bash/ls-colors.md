@@ -15,8 +15,6 @@ Parses exported color variables from a Zsh config and displays their names with 
 ## Dependencies
 
 - rg (ripgrep)
-- awk
-- tr
 
 ## Source
 

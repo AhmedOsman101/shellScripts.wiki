@@ -20,12 +20,12 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Description                                              |
-| ----- | ---------- | ------- | -------------------------------------------------------- |
-| -n    | --notify   | Boolean | Play the terminal's bell when the command finishes       |
-| -p    | --preserve | Boolean | Preserve output between retries (don't clear the screen) |
-| -d?   | --delay    | String  | Delay in seconds between retries                         |
-| -t?   | --tries    | String  | If command didn't complete after n tries, exit           |
+| Short | Long       | Type    | Required | Description                                              |
+| ----- | ---------- | ------- | -------- | -------------------------------------------------------- |
+| -n    | --notify   | Boolean | Optional | Play the terminal's bell when the command finishes       |
+| -p    | --preserve | Boolean | Optional | Preserve output between retries (don't clear the screen) |
+| -d    | --delay    | String  | Optional | Delay in seconds between retries                         |
+| -t    | --tries    | String  | Optional | If command didn't complete after n tries, exit           |
 
 ## Positional Arguments
 

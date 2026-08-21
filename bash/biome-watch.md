@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type   | Description                                      |
-| ----- | ---------- | ------ | ------------------------------------------------ |
-| -d?   | --debounce | String | Time to wait for new events before taking action |
+| Short | Long       | Type   | Required | Description                                      |
+| ----- | ---------- | ------ | -------- | ------------------------------------------------ |
+| -d    | --debounce | String | Optional | Time to wait for new events before taking action |
 
 ## Dependencies
 

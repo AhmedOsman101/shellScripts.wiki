@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long   | Type    | Description                    |
-| ----- | ------ | ------- | ------------------------------ |
-| -l    | --last | Boolean | Prints only the last component |
+| Short | Long   | Type    | Required | Description                    |
+| ----- | ------ | ------- | -------- | ------------------------------ |
+| -l    | --last | Boolean | Optional | Prints only the last component |
 
 ## Positional Arguments
 

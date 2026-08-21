@@ -17,9 +17,9 @@ Required Arguments:
 
 ## Flags & Options
 
-| Short | Long         | Type   | Description                 |
-| ----- | ------------ | ------ | --------------------------- |
-| -n    | --iterations | String | Number of iterations to run |
+| Short | Long         | Type   | Required | Description                 |
+| ----- | ------------ | ------ | -------- | --------------------------- |
+| -n    | --iterations | String | Required | Number of iterations to run |
 
 ## Positional Arguments
 

@@ -22,10 +22,10 @@ Required Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type   | Description                              |
-| ----- | -------- | ------ | ---------------------------------------- |
-| -s    | --source | String | The local endpoint (e.g. localhost:3000) |
-| -t    | --target | String | The target proxy url (e.g. local.dev)    |
+| Short | Long     | Type   | Required | Description                              |
+| ----- | -------- | ------ | -------- | ---------------------------------------- |
+| -s    | --source | String | Required | The local endpoint (e.g. localhost:3000) |
+| -t    | --target | String | Required | The target proxy url (e.g. local.dev)    |
 
 ## Dependencies
 

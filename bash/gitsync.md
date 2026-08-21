@@ -19,11 +19,11 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long      | Type    | Description                                                   |
-| ----- | --------- | ------- | ------------------------------------------------------------- |
-| -b?   | --branch  | String  | Specify the branch to work on. Defaults to current branch.    |
-| -m    | --message | Boolean | Opens an interactive model for adding a custom commit message |
-| -s    | --staged  | Boolean | Commits the staged changes only, no auto stage                |
+| Short | Long      | Type    | Required | Description                                                   |
+| ----- | --------- | ------- | -------- | ------------------------------------------------------------- |
+| -b    | --branch  | String  | Optional | Specify the branch to work on. Defaults to current branch.    |
+| -m    | --message | Boolean | Optional | Opens an interactive model for adding a custom commit message |
+| -s    | --staged  | Boolean | Optional | Commits the staged changes only, no auto stage                |
 
 ## Dependencies
 

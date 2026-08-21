@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description               |
-| ----- | -------- | ------- | ------------------------- |
-| -q    | --quiet  | Boolean | Supress output            |
-| -b    | --backup | Boolean | Create backup with suffix |
+| Short | Long     | Type    | Required | Description               |
+| ----- | -------- | ------- | -------- | ------------------------- |
+| -q    | --quiet  | Boolean | Optional | Supress output            |
+| -b    | --backup | Boolean | Optional | Create backup with suffix |
 
 ## Positional Arguments
 

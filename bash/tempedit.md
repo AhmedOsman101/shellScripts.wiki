@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Description                                                          |
-| ----- | ---------- | ------- | -------------------------------------------------------------------- |
-| -p    | --preserve | Boolean | Keep the file after the editing is done, the default is deleting it. |
+| Short | Long       | Type    | Required | Description                                                          |
+| ----- | ---------- | ------- | -------- | -------------------------------------------------------------------- |
+| -p    | --preserve | Boolean | Optional | Keep the file after the editing is done, the default is deleting it. |
 
 ## Positional Arguments
 

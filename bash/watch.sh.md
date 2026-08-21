@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type   | Description                                      |
-| ----- | ---------- | ------ | ------------------------------------------------ |
-| -d?   | --debounce | String | Time to wait for new events before taking action |
-| -c?   | --command  | String | The command to run                               |
+| Short | Long       | Type   | Required | Description                                      |
+| ----- | ---------- | ------ | -------- | ------------------------------------------------ |
+| -d    | --debounce | String | Optional | Time to wait for new events before taking action |
+| -c    | --command  | String | Optional | The command to run                               |
 
 ## Positional Arguments
 

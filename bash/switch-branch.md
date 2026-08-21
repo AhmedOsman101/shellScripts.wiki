@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                                                     |
-| ----- | -------- | ------- | --------------------------------------------------------------- |
-| -n    | --new    | Boolean | Create a new branch and switch to it                            |
-| -o    | --orphan | Boolean | Create a new orphan branch (no parent history) and switch to it |
+| Short | Long     | Type    | Required | Description                                                     |
+| ----- | -------- | ------- | -------- | --------------------------------------------------------------- |
+| -n    | --new    | Boolean | Optional | Create a new branch and switch to it                            |
+| -o    | --orphan | Boolean | Optional | Create a new orphan branch (no parent history) and switch to it |
 
 ## Positional Arguments
 

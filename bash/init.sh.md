@@ -21,9 +21,9 @@ Environment Variables:
 
 ## Flags & Options
 
-| Short | Long     | Type  | Description                                              |
-| ----- | -------- | ----- | -------------------------------------------------------- |
-| -s?[] | --shells | Array | cmdarg "s?[]" "shells" 'Shell config(s) to install into' |
+| Short | Long     | Type  | Required | Description                                              |
+| ----- | -------- | ----- | -------- | -------------------------------------------------------- |
+| -s    | --shells | Array | Optional | cmdarg "s?[]" "shells" 'Shell config(s) to install into' |
 
 ## Dependencies
 

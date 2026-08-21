@@ -20,12 +20,12 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                                     |
-| ----- | -------- | ------- | ----------------------------------------------- |
-| -b    | --backup | Boolean | Creates a backup .bak file of the original file |
-| -f    | --force  | Boolean | Overwrite the original file without cofirmation |
-| -a    | --array  | Boolean | Returns the output as a bash compatible array   |
-| -q    | --quiet  | Boolean | Runs quietly without output on success          |
+| Short | Long     | Type    | Required | Description                                     |
+| ----- | -------- | ------- | -------- | ----------------------------------------------- |
+| -b    | --backup | Boolean | Optional | Creates a backup .bak file of the original file |
+| -f    | --force  | Boolean | Optional | Overwrite the original file without cofirmation |
+| -a    | --array  | Boolean | Optional | Returns the output as a bash compatible array   |
+| -q    | --quiet  | Boolean | Optional | Runs quietly without output on success          |
 
 ## Positional Arguments
 

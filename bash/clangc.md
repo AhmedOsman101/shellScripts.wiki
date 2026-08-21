@@ -20,12 +20,12 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long            | Type    | Description                                        |
-| ----- | --------------- | ------- | -------------------------------------------------- |
-| -c    | --compile       | Boolean | Compile the files in the current working directory |
-| -o?   | --output        | String  | Specify the output file name                       |
-| -a?[] | --compiler_args | Array   | Custom compiler arguments                          |
-| -q    | --quiet         | Boolean | Supress all output                                 |
+| Short | Long            | Type    | Required | Description                                        |
+| ----- | --------------- | ------- | -------- | -------------------------------------------------- |
+| -c    | --compile       | Boolean | Optional | Compile the files in the current working directory |
+| -o    | --output        | String  | Optional | Specify the output file name                       |
+| -a    | --compiler_args | Array   | Optional | Custom compiler arguments                          |
+| -q    | --quiet         | Boolean | Optional | Supress all output                                 |
 
 ## Positional Arguments
 

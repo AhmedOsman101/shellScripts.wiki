@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long        | Type    | Description                     |
-| ----- | ----------- | ------- | ------------------------------- |
-| -o    | --overwrite | Boolean | Overwrite the file if it exists |
+| Short | Long        | Type    | Required | Description                     |
+| ----- | ----------- | ------- | -------- | ------------------------------- |
+| -o    | --overwrite | Boolean | Optional | Overwrite the file if it exists |
 
 ## Positional Arguments
 

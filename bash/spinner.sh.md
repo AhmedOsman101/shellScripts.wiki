@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long    | Type   | Description                                                                        |
-| ----- | ------- | ------ | ---------------------------------------------------------------------------------- |
-| -c?   | --color | String | Color of the spinner (black, red, green, yellow, blue, magenta, cyan, white, gray) |
-| -t?   | --theme | String | The theme of the spinner (available: dots, bar, circle)                            |
+| Short | Long    | Type   | Required | Description                                                                        |
+| ----- | ------- | ------ | -------- | ---------------------------------------------------------------------------------- |
+| -c    | --color | String | Optional | Color of the spinner (black, red, green, yellow, blue, magenta, cyan, white, gray) |
+| -t    | --theme | String | Optional | The theme of the spinner (available: dots, bar, circle)                            |
 
 ## Positional Arguments
 

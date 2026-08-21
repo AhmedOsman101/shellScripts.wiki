@@ -18,10 +18,10 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long     | Type    | Description                                     |
-| ----- | -------- | ------- | ----------------------------------------------- |
-| -b    | --backup | Boolean | Creates a backup .bak file of the original file |
-| -s?   | --str    | String  | The string to trim                              |
+| Short | Long     | Type    | Required | Description                                     |
+| ----- | -------- | ------- | -------- | ----------------------------------------------- |
+| -b    | --backup | Boolean | Optional | Creates a backup .bak file of the original file |
+| -s    | --str    | String  | Optional | The string to trim                              |
 
 ## Positional Arguments
 

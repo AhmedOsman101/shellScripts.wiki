@@ -2,7 +2,7 @@
 
 ## Description
 
-Prints info messages in purple with a '[SUCCESS] ' prefix; reads from stdin or arguments
+Prints info messages in purple with a '[INFO] ' prefix; reads from stdin or arguments
 
 ## Usage
 

@@ -19,9 +19,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long   | Type   | Description                    |
-| ----- | ------ | ------ | ------------------------------ |
-| -f?   | --file | String | Input file or URL to read from |
+| Short | Long   | Type   | Required | Description                    |
+| ----- | ------ | ------ | -------- | ------------------------------ |
+| -f    | --file | String | Optional | Input file or URL to read from |
 
 ## Dependencies
 

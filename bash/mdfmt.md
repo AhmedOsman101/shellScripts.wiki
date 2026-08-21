@@ -17,9 +17,9 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long   | Type   | Description                          |
-| ----- | ------ | ------ | ------------------------------------ |
-| -j?   | --jobs | String | How many threads to use in parallel? |
+| Short | Long   | Type   | Required | Description                          |
+| ----- | ------ | ------ | -------- | ------------------------------------ |
+| -j    | --jobs | String | Optional | How many threads to use in parallel? |
 
 ## Positional Arguments
 
