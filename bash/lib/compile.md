@@ -2,7 +2,12 @@
 
 ## Description
 
-_No description available._
+Common compiler helpers for cppc and clangc
+
+- safe array passing via namerefs
+- cache key includes compiler version
+- optional NO_CACHE to disable caching
+- writes stderr of failed builds to cache dir (stderr.log)
 
 ## Usage
 
