@@ -13,7 +13,7 @@ Documents non-bash scripts using an LLM to generate wiki pages
 
 Optional Arguments:
     -d,--dir v : String. Wiki directory (Default "/home/othman/scripts/wiki")
-    -p,--provider v : String. LLM provider (opencode, pi, claude) (Default "pi")
+    -p,--provider v : String. LLM provider (opencode, pi, omp, claude) (Default "omp")
     -m,--model v : String. LLM model to use 
     -f,--force : Boolean. Overwrite existing pages 
     -v,--verbose : Boolean. Enable verbose output 
@@ -21,13 +21,13 @@ Optional Arguments:
 
 ## Flags & Options
 
-| Short | Long       | Type    | Required | Description                         |
-| ----- | ---------- | ------- | -------- | ----------------------------------- |
-| -d    | --dir      | String  | Optional | Wiki directory                      |
-| -p    | --provider | String  | Optional | LLM provider (opencode, pi, claude) |
-| -m    | --model    | String  | Optional | LLM model to use                    |
-| -f    | --force    | Boolean | Optional | Overwrite existing pages            |
-| -v    | --verbose  | Boolean | Optional | Enable verbose output               |
+| Short | Long       | Type    | Required | Description                              |
+| ----- | ---------- | ------- | -------- | ---------------------------------------- |
+| -d    | --dir      | String  | Optional | Wiki directory                           |
+| -p    | --provider | String  | Optional | LLM provider (opencode, pi, omp, claude) |
+| -m    | --model    | String  | Optional | LLM model to use                         |
+| -f    | --force    | Boolean | Optional | Overwrite existing pages                 |
+| -v    | --verbose  | Boolean | Optional | Enable verbose output                    |
 
 ## Dependencies
 
