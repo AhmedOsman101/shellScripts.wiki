@@ -12,7 +12,7 @@ get-ext (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Exports VS Code extensions to a JSON file with options to overwrite existing files
 
 Optional Arguments:
-    -o,--overwrite : Boolean. Overwrite the file if it exists
+    -o,--overwrite : Boolean. Overwrite the file if it exists 
 ```
 
 ## Flags & Options

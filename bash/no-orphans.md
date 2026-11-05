@@ -12,7 +12,7 @@ no-orphans (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Removes orphan packages using paru
 
 Optional Arguments:
-    -f,--force : Boolean. Don't ask for confirmation and delete all
+    -f,--force : Boolean. Don't ask for confirmation and delete all 
 ```
 
 ## Flags & Options

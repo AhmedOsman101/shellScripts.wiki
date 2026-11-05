@@ -12,7 +12,7 @@ pnpm-ls (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 List globally installed pnpm packages
 
 Optional Arguments:
-    -v,--versions : Boolean. Whether to display the package versions or not
+    -v,--versions : Boolean. Whether to display the package versions or not 
 ```
 
 ## Flags & Options

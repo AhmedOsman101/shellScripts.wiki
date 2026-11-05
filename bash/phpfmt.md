@@ -2,18 +2,18 @@
 
 ## Description
 
-Formats PHP files using phpcbf; accepts files, directories, or reads from stdin
+Formats PHP files using phpcbf and php-cs-fixer; accepts files, directories, or reads from stdin
 
 ## Usage
 
 ```bash
 phpfmt (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 
-Formats PHP files using phpcbf; accepts files, directories, or reads from stdin
+Formats PHP files using phpcbf and php-cs-fixer; accepts files, directories, or reads from stdin
 
 Optional Arguments:
-    -q,--quiet : Boolean. Supress output
-    -b,--backup : Boolean. Create backup with suffix
+    -q,--quiet : Boolean. Supress output 
+    -b,--backup : Boolean. Create backup with suffix 
 ```
 
 ## Flags & Options
@@ -30,6 +30,7 @@ This script accepts positional arguments after `--`.
 ## Dependencies
 
 - phpcbf (php-codesniffer)
+- php-cs-fixer
 
 ## Source
 

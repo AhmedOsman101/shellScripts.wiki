@@ -12,7 +12,7 @@ mdclean (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Cleans Markdown files from common Unicode garbage symbols and fixes formatting.
 
 Optional Arguments:
-    -q,--quiet : Boolean. Supress output
+    -q,--quiet : Boolean. Supress output 
     -j,--jobs v : String. How many threads to use in parallel? (Default "8")
 ```
 

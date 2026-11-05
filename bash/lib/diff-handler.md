@@ -7,14 +7,15 @@ Utility library for handling file diffs and conflicts
 - DIFF_TOOLS registry of diff commands (code, cursor, meld, vimdiff, colordiff, diff, ...)
 - selectDiffTool: interactive tool choice (gum menu when available), cached in ~/.cache/diff-handler
 - showDiff <orig> <new>: run/pipe the chosen tool on two files
-- handleExistingFile <dest> <temp>: prompt Merge / Overwrite / Keep original
+- handleExistingFile <dest> <temp>: prompt Merge / Overwrite / Keep original / Delete
 
 ## Usage
 
 Include this library in your script:
 
 ```bash
-source "$(include "lib/diff-handler.sh")"
+# shellcheck source=lib/diff-handler.sh
+source "$(include "lib/diff-handler.sh")
 ```
 
 ## Source

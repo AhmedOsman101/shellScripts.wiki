@@ -12,7 +12,7 @@ renamefile (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Renames a file
 
 Optional Arguments:
-    -f,--force : Boolean. Don't ask for confirmation
+    -f,--force : Boolean. Don't ask for confirmation 
 ```
 
 ## Flags & Options

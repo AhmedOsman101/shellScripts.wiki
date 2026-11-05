@@ -12,8 +12,8 @@ biome-check (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Runs the check command and fixes changes with biome.js
 
 Optional Arguments:
-    -s,--summary : Boolean. Change the reporter type to summary
-    -u,--unsafe : Boolean. Apply unsafe fixes
+    -s,--summary : Boolean. Change the reporter type to summary 
+    -u,--unsafe : Boolean. Apply unsafe fixes 
     -m,--max-diagnostics v : String. Limit the amount of diagnostics displayed. When 'none' is provided, the limit is lifted. (Default "20")
 ```
 

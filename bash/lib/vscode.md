@@ -13,7 +13,8 @@ Query VS Code extensions from its local data files
 Include this library in your script:
 
 ```bash
-source "$(include "lib/vscode.sh")"
+# shellcheck source=lib/vscode.sh
+source "$(include "lib/vscode.sh")
 ```
 
 ## Source

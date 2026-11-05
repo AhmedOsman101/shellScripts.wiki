@@ -16,8 +16,8 @@ Usage: replace.sh <search> <replace> [OPTIONS]
     replace: string to replace with
 
 Optional Arguments:
-    -f,--files v[, ...] : Array. Files to perform replace on. Pass this argument multiple times for multiple values.
-    -b,--backup : Boolean. Have a backup of the original files
+    -f,--files v[, ...] : Array. Files to perform replace on. Pass this argument multiple times for multiple values. 
+    -b,--backup : Boolean. Have a backup of the original files 
 ```
 
 ## Flags & Options

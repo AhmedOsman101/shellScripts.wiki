@@ -2,14 +2,14 @@
 
 ## Description
 
-Formats Markdown files using Prettier; auto-discovers files with fd or formats given .md/.markdown files
+Formats Markdown files using Bun fmt; auto-discovers files with fd or formats given .md/.markdown files
 
 ## Usage
 
 ```bash
 mdfmt (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 
-Formats Markdown files using Prettier; auto-discovers files with fd or formats given .md/.markdown files
+Formats Markdown files using Bun fmt; auto-discovers files with fd or formats given .md/.markdown files
 
 Optional Arguments:
     -j,--jobs v : String. How many threads to use in parallel? (Default "8")
@@ -29,7 +29,7 @@ This script accepts positional arguments after `--`.
 
 - fd | fdfind (fd-find)
 - awk
-- prettier
+- bun
 
 ## Source
 

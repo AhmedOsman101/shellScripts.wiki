@@ -14,7 +14,8 @@ Common compiler helpers for cppc and clangc
 Include this library in your script:
 
 ```bash
-source "$(include "lib/compile.sh")"
+# shellcheck source=lib/compile.sh
+source "$(include "lib/compile.sh")
 ```
 
 ## Source

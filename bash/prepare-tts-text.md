@@ -14,7 +14,7 @@ Prepare and clean text for text-to-speech
 Removes markdown symbols, code blocks, and normalizes sentence structure
 
 Optional Arguments:
-    -f,--file v : String. Input file or URL to read from
+    -f,--file v : String. Input file or URL to read from 
 ```
 
 ## Flags & Options

@@ -16,11 +16,11 @@ Supports Pandoc input, Markdown, Word, PDF, HTML, URLs, and raw text
 Can pipe audio live or save to WAV
 
 Optional Arguments:
-    -l,--list : Boolean. Lists available voices
-    -v,--voice v : String. The voice to use
-    -o,--output v : String. Optional output WAV file path
-    -y,--yes : Boolean. Answer all questions with yes
-    -c,--clear : Boolean. Clears the cache directory
+    -l,--list : Boolean. Lists available voices 
+    -v,--voice v : String. The voice to use 
+    -o,--output v : String. Optional output WAV file path 
+    -y,--yes : Boolean. Answer all questions with yes 
+    -c,--clear : Boolean. Clears the cache directory 
 ```
 
 ## Flags & Options

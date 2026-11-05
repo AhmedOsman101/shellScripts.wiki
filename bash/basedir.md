@@ -12,7 +12,7 @@ basedir (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 
 
 Optional Arguments:
-    -l,--last : Boolean. Prints only the last component
+    -l,--last : Boolean. Prints only the last component 
 ```
 
 ## Flags & Options

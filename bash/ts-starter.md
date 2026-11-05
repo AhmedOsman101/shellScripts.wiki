@@ -14,7 +14,7 @@ Starter kit for typescript projects with formatter, editorconfig, and pre-commit
 Bootstrap typescript projects quickly, installs biome, husky, and editorconfig
 
 Optional Arguments:
-    -b,--biome-version v : String. Biome version to install (Default "latest")
+    -b,--biome-version v : String. Biome version to install (Default "2.6.3")
 ```
 
 ## Flags & Options

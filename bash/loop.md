@@ -12,10 +12,10 @@ loop (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Repeats a given command or block of code for n times
 
 Required Arguments:
-    -n,--iterations v : String. Number of iterations
+    -n,--iterations v : String. Number of iterations 
 
 Optional Arguments:
-    -c,--clear : Boolean. Clear the output after each iteration
+    -c,--clear : Boolean. Clear the output after each iteration 
     -d,--delay v : String. Delay in seconds between iterations (Default "0")
 ```
 

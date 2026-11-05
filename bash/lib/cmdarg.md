@@ -9,7 +9,8 @@ _No description available._
 Include this library in your script:
 
 ```bash
-source "$(include "lib/cmdarg.sh")"
+# shellcheck source=lib/cmdarg.sh
+source "$(include "lib/cmdarg.sh")
 ```
 
 ## Source

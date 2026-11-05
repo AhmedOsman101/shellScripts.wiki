@@ -2,7 +2,7 @@
 
 ## Description
 
-Replaces all spaces in file names to underscores (\_)
+Replaces all spaces in file names to underscores (_)
 
 ## Usage
 

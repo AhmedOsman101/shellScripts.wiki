@@ -12,8 +12,8 @@ mvp (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Moves a file to a new location, creating the target directory if necessary
 
 Optional Arguments:
-    -f,--force : Boolean. Overwrite without confirmation
-    -i,--interactive : Boolean. Confirm before overwriting
+    -f,--force : Boolean. Overwrite without confirmation 
+    -i,--interactive : Boolean. Confirm before overwriting 
 ```
 
 ## Flags & Options

@@ -12,8 +12,8 @@ pkg-files (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Displays all files/directories owned by a given package.
 
 Optional Arguments:
-    -a,--all : Boolean. Shows both directories and files
-    -d,--directories : Boolean. Show directories only
+    -a,--all : Boolean. Shows both directories and files 
+    -d,--directories : Boolean. Show directories only 
 ```
 
 ## Flags & Options

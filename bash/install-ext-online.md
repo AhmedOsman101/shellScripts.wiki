@@ -14,9 +14,9 @@ Installs VS Code extensions from a JSON file by combining with online extensions
 Origin can be a JSON file, or one of: disabled, enabled, all
 
 Optional Arguments:
-    -e,--selectedExtensions v[, ...] : Array. Choose predefined set of extensions. Pass this argument multiple times for multiple values.
-    -i,--interactive : Boolean. Interactively choose which extensions to install
-    -t,--tries v : String. Maximum number of install attempts per extension
+    -e,--selectedExtensions v[, ...] : Array. Choose predefined set of extensions. Pass this argument multiple times for multiple values. 
+    -i,--interactive : Boolean. Interactively choose which extensions to install 
+    -t,--tries v : String. Maximum number of install attempts per extension 
 
 Positional Arguments:
     origin       Extensions source: JSON file path or one of: disabled, enabled, all (default: all)

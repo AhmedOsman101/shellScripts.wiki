@@ -12,7 +12,7 @@ android-specs (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Prints out the specs of the connected android device using adb.
 
 Optional Arguments:
-    -s,--short : Boolean. Show only essential info
+    -s,--short : Boolean. Show only essential info 
 ```
 
 ## Flags & Options

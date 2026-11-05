@@ -13,7 +13,7 @@ Watches files with specified extensions and runs a given command using watchexec
 
 Optional Arguments:
     -d,--debounce v : String. Time to wait for new events before taking action (Default "5s")
-    -c,--command v : String. The command to run
+    -c,--command v : String. The command to run 
 ```
 
 ## Flags & Options

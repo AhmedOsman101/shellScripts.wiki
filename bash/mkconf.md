@@ -19,7 +19,7 @@ This script accepts positional arguments after `--`.
 ## Dependencies
 
 - gum
-- tuckr
+- stow
 
 ## Source
 

@@ -14,7 +14,7 @@ Replaces LaTeX math delimiters with Obsidian's delimiters in a given file
 Usage: mdmath <files>
 
 Optional Arguments:
-    -q,--quiet : Boolean. Supress output
+    -q,--quiet : Boolean. Supress output 
     -j,--jobs v : String. How many threads to use in parallel? (Default "8")
 ```
 

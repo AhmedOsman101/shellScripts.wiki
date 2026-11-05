@@ -13,8 +13,8 @@ Automates adding, committing with a timestamp, and pushing changes to a Git repo
 
 Optional Arguments:
     -b,--branch v : String. Specify the branch to work on. Defaults to current branch. (Default "#no-branch#")
-    -m,--message : Boolean. Opens an interactive model for adding a custom commit message
-    -s,--staged : Boolean. Commits the staged changes only, no auto stage
+    -m,--message : Boolean. Opens an interactive model for adding a custom commit message 
+    -s,--staged : Boolean. Commits the staged changes only, no auto stage 
 ```
 
 ## Flags & Options
@@ -29,6 +29,7 @@ Optional Arguments:
 
 - git
 - gum
+- commit-sage (commit-sage-bin)
 
 ## Source
 

@@ -13,7 +13,8 @@ ANSI color and style printing library
 Include this library in your script:
 
 ```bash
-source "$(include "lib/loggers.sh")"
+# shellcheck source=lib/loggers.sh
+source "$(include "lib/loggers.sh")
 ```
 
 ## Source

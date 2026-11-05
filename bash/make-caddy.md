@@ -16,8 +16,8 @@ config to /etc/caddy/sites, generates a local TLS certificate with
 mkcert, adds a /etc/hosts entry, and restarts Caddy to apply it.
 
 Required Arguments:
-    -s,--source v : String. The local endpoint (e.g. localhost:3000)
-    -t,--target v : String. The target proxy url (e.g. local.dev)
+    -s,--source v : String. The local endpoint (e.g. localhost:3000) 
+    -t,--target v : String. The target proxy url (e.g. local.dev) 
 ```
 
 ## Flags & Options

@@ -12,10 +12,10 @@ repeat-it (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Repeat a command until it succeeds
 
 Optional Arguments:
-    -n,--notify : Boolean. Play the terminal's bell when the command finishes
-    -p,--preserve : Boolean. Preserve output between retries (don't clear the screen)
+    -n,--notify : Boolean. Play the terminal's bell when the command finishes 
+    -p,--preserve : Boolean. Preserve output between retries (don't clear the screen) 
     -d,--delay v : String. Delay in seconds between retries (Default "5")
-    -t,--tries v : String. If command didn't complete after n tries, exit
+    -t,--tries v : String. If command didn't complete after n tries, exit 
 ```
 
 ## Flags & Options

@@ -12,7 +12,7 @@ rmwhich (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Deletes the source of a script, if it exists
 
 Optional Arguments:
-    -f,--force : Boolean. Deletes without confirmation
+    -f,--force : Boolean. Deletes without confirmation 
 ```
 
 ## Flags & Options

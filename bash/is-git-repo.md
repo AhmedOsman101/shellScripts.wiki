@@ -12,7 +12,7 @@ is-git-repo (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Checks if the current directory is a Git repository and not inside a .git directory
 
 Optional Arguments:
-    -s,--safe : Boolean. Wether to exit with non-zero code or to kill the parent process as well
+    -s,--safe : Boolean. Wether to exit with non-zero code or to kill the parent process as well 
 ```
 
 ## Flags & Options

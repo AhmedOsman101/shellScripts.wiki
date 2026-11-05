@@ -12,8 +12,8 @@ shellfmt (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 A script for formatting bash code and fixing common issues in code
 
 Optional Arguments:
-    -i,--in-place : Boolean. Edit file in place
-    -f,--file v : String. Path to shell script file (default: read from stdin)
+    -i,--in-place : Boolean. Edit file in place 
+    -f,--file v : String. Path to shell script file (default: read from stdin) 
 ```
 
 ## Flags & Options

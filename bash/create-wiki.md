@@ -13,12 +13,13 @@ Generates wiki pages for all scripts in the repository
 
 Optional Arguments:
     -d,--dir v : String. Wiki directory (Default "/home/othman/scripts/wiki")
-    -f,--force : Boolean. Overwrite existing pages
-    -a,--all : Boolean. Also generate pages for non-bash scripts using LLM
+    -f,--force : Boolean. Overwrite existing pages 
+    -a,--all : Boolean. Also generate pages for non-bash scripts using LLM 
     -p,--provider v : String. LLM provider (opencode, pi, claude) (Default "pi")
-    -m,--model v : String. LLM model to use
-    -v,--verbose : Boolean. Enable verbose output
+    -m,--model v : String. LLM model to use 
+    -v,--verbose : Boolean. Enable verbose output 
     -j,--jobs v : String. How many threads to use in parallel? (Default "8")
+    -t,--trace : Boolean. Debugging mode 
 ```
 
 ## Flags & Options
@@ -32,6 +33,7 @@ Optional Arguments:
 | -m    | --model    | String  | Optional | LLM model to use                                   |
 | -v    | --verbose  | Boolean | Optional | Enable verbose output                              |
 | -j    | --jobs     | String  | Optional | How many threads to use in parallel?               |
+| -t    | --trace    | Boolean | Optional | Debugging mode                                     |
 
 ## Positional Arguments
 

@@ -12,7 +12,7 @@ benchmark (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Benchmarks a command by running it multiple times and collecting statistics
 
 Required Arguments:
-    -n,--iterations v : String. Number of iterations to run
+    -n,--iterations v : String. Number of iterations to run 
 ```
 
 ## Flags & Options

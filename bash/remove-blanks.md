@@ -12,7 +12,7 @@ remove-blanks (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Removes blank lines from stdin or a file
 
 Optional Arguments:
-    -b,--backup : Boolean. Creates a backup .bak file of the original file
+    -b,--backup : Boolean. Creates a backup .bak file of the original file 
 ```
 
 ## Flags & Options

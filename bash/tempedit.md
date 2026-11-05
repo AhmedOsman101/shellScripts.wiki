@@ -12,7 +12,7 @@ tempedit (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Creates a temporary file to edit with the given extension
 
 Optional Arguments:
-    -p,--preserve : Boolean. Keep the file after the editing is done, the default is deleting it.
+    -p,--preserve : Boolean. Keep the file after the editing is done, the default is deleting it. 
 ```
 
 ## Flags & Options

@@ -12,8 +12,8 @@ switch-branch (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Switches between Git branches
 
 Optional Arguments:
-    -n,--new : Boolean. Create a new branch and switch to it
-    -o,--orphan : Boolean. Create a new orphan branch (no parent history) and switch to it
+    -n,--new : Boolean. Create a new branch and switch to it 
+    -o,--orphan : Boolean. Create a new orphan branch (no parent history) and switch to it 
 ```
 
 ## Flags & Options

@@ -12,7 +12,7 @@ image-text (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Generates a blank image with text on it
 
 Required Arguments:
-    -m,--message v : String. The text to be written on the image
+    -m,--message v : String. The text to be written on the image 
 
 Optional Arguments:
     -w,--width v : String. The image's width in pixels (Default "1280")

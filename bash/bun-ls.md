@@ -12,7 +12,7 @@ bun-ls (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Lists all global packages installed with Bun
 
 Optional Arguments:
-    -v,--versions : Boolean. Whether to display the package versions or not
+    -v,--versions : Boolean. Whether to display the package versions or not 
 ```
 
 ## Flags & Options

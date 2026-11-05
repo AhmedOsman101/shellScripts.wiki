@@ -12,7 +12,7 @@ ocr (c) 2024-2026: Ahmad Othman <ahmad.ali.othman@outlook.com>
 Extract text from an image using Tesseract
 
 Optional Arguments:
-    -s,--save : Boolean. Save the result to a file
+    -s,--save : Boolean. Save the result to a file 
 ```
 
 ## Flags & Options
