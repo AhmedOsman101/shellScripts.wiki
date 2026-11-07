@@ -2,7 +2,7 @@
 
 ## Description
 
-Creates daily Timeshift backup, exports installed packages, VS Code extensions, and unique pnpm global packages
+Creates daily Snapper snapshot, exports installed packages, VS Code extensions, and unique pnpm global packages
 
 ## Usage
 
@@ -12,7 +12,7 @@ daily.sh [options] [arguments]
 
 ## Dependencies
 
-- timeshift
+- snapper
 - sudo
 
 ## Source
